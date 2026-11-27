@@ -31,7 +31,6 @@
     <g class="ty1"><rect x="48.8" y="78" width="8.4" height="19" fill="#ffffff" class="cb1"/><rect x="57.199999999999996" y="77" width="52.400000000000006" height="21" fill="#1e1e1e"/></g>
     <rect x="48.8" y="78" width="58.800000000000004" height="19" fill="#1e1e1e" class="pre1"/>
     <text class="mono fade" x="32.0" y="114" fill="#8ff0a4" font-weight="700" style="animation-delay:1.40s" xml:space="preserve" textLength="92.4" lengthAdjust="spacingAndGlyphs">niruxxdaboi</text>
-    <text class="mono fade" x="132.8" y="114" fill="#ffffff" style="animation-delay:1.40s" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs">— a friendly nerd who likes to tinker</text>
     <text class="mono fade" x="32.0" y="136" fill="#8ff0a4" font-weight="700" style="animation-delay:1.92s" xml:space="preserve" textLength="8.4" lengthAdjust="spacingAndGlyphs">$</text>
     <text class="mono " x="48.8" y="136" fill="#ffffff" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs">cat ~/.interests</text>
     <g class="ty2"><rect x="48.8" y="122" width="8.4" height="19" fill="#ffffff" class="cb2"/><rect x="57.199999999999996" y="121" width="136.4" height="21" fill="#1e1e1e"/></g>
@@ -40,12 +39,12 @@
     <text class="mono fade" x="82.4" y="158" fill="#9a9996" style="animation-delay:3.22s" xml:space="preserve" textLength="16.8" lengthAdjust="spacingAndGlyphs">+ </text>
     <text class="mono fade" x="99.2" y="158" fill="#99c1f1" style="animation-delay:3.22s" xml:space="preserve" textLength="58.8" lengthAdjust="spacingAndGlyphs">Windows</text>
     <text class="mono fade" x="166.4" y="158" fill="#9a9996" style="animation-delay:3.22s" xml:space="preserve" textLength="16.8" lengthAdjust="spacingAndGlyphs">+ </text>
-    <text class="mono fade" x="183.2" y="158" fill="#8ff0a4" style="animation-delay:3.22s" xml:space="preserve" textLength="92.4" lengthAdjust="spacingAndGlyphs">Open Source</text>
+    <text class="mono fade" x="183.2" y="158" fill="#8ff0a4" style="animation-delay:3.22s" xml:space="preserve" textLength="92.4" lengthAdjust="spacingAndGlyphs">Open source</text>
     <text class="mono fade" x="292.4" y="158" fill="#9a9996" style="animation-delay:3.22s" xml:space="preserve" textLength="25.2" lengthAdjust="spacingAndGlyphs">·  </text>
-    <text class="mono fade" x="317.6" y="158" fill="#dc8add" style="animation-delay:3.22s" xml:space="preserve" textLength="100.8" lengthAdjust="spacingAndGlyphs">UI/UX addict</text>
+    <text class="mono fade" x="317.6" y="158" fill="#dc8add" style="animation-delay:3.22s" xml:space="preserve" textLength="100.8" lengthAdjust="spacingAndGlyphs">UI/UX design</text>
     <text class="mono fade" x="435.2" y="158" fill="#9a9996" style="animation-delay:3.22s" xml:space="preserve" textLength="25.2" lengthAdjust="spacingAndGlyphs">·  </text>
-    <text class="mono fade" x="460.4" y="158" fill="#ffbe6f" style="animation-delay:3.22s" xml:space="preserve" textLength="235.2" lengthAdjust="spacingAndGlyphs">now pairing with Claude Code</text>
-    <text class="mono fade" x="32.0" y="180" fill="#9a9996" style="animation-delay:3.29s" xml:space="preserve" textLength="554.4" lengthAdjust="spacingAndGlyphs"># Arch, Ubuntu, Debian, Fedora — pick one, I've probably broken it</text>
+    <text class="mono fade" x="460.4" y="158" fill="#ffbe6f" style="animation-delay:3.22s" xml:space="preserve" textLength="92.4" lengthAdjust="spacingAndGlyphs">Claude Code</text>
+    <text class="mono fade" x="32.0" y="180" fill="#9a9996" style="animation-delay:3.29s" xml:space="preserve" textLength="520.8" lengthAdjust="spacingAndGlyphs"># Distributions include Arch Linux, Ubuntu, Debian, and Fedora</text>
     <text class="mono fade" x="32.0" y="202" fill="#8ff0a4" font-weight="700" style="animation-delay:3.66s" xml:space="preserve" textLength="8.4" lengthAdjust="spacingAndGlyphs">$</text>
     <g class="fade" style="animation-delay:3.66s"><rect class="cur" x="48.8" y="188" width="8.4" height="19" fill="#ffffff"/></g>
   </g>

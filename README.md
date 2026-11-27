@@ -4,7 +4,7 @@
 
 <br>
 
-<img width="100%" src="assets/gtk/header.svg" alt="A GNOME Console window. whoami: niruxxdaboi — a friendly nerd who likes to tinker. Interests: Linux, Windows, Open Source, UI/UX addict, now pairing with Claude Code." />
+<img width="100%" src="assets/gtk/header.svg" alt="GNOME Console showing the username niruxxdaboi and interests in Linux, Windows, open source, UI/UX design, and Claude Code." />
 
 <br>
 
@@ -20,13 +20,12 @@
 <h2 align="center">About me</h2>
 
 <p align="center">
-Give me a machine and I'll find a reason to take it apart. I distro-hop more than I'd like to admit,<br>
-I'm just as happy in a terminal as I am obsessing over a pixel-perfect UI, and lately that means<br>
-pairing with Claude to move faster without losing the details I care about.
+I like trying different Linux distributions, customizing my setup, and writing scripts for tasks I do often.<br>
+I also enjoy designing interfaces and figuring out how small changes to a layout can make it easier to use.
 </p>
 
 <p align="center">
-<img width="100%" src="assets/gtk/neofetch.svg" alt="neofetch --mini — niruxxdaboi@localhost. OS: Arch Linux + Windows 11 (dual-boot). Shell: zsh. WM/DE: pixel-perfect or bust. Uptime: however long it takes to fix one more thing. Co-pilot: Claude Code. Location: between a terminal and a design file." />
+<img width="100%" src="assets/gtk/neofetch.svg" alt="Neofetch summary for niruxxdaboi. Arch Linux and Windows 11 in a dual-boot setup, Zsh shell, desktop and terminal themes, Bash and Zsh scripting, Claude Code, and personal websites." />
 </p>
 
 <br>
@@ -34,12 +33,12 @@ pairing with Claude to move faster without losing the details I care about.
 <h2 align="center">Interests</h2>
 
 <p align="center">
-<img width="100%" src="assets/gtk/albums.svg" alt="Interests: Distro Hopper — Ubuntu, Arch, Debian, Fedora, if it boots I've probably broken it at least once. Bash / Zsh Scripting — automating the boring stuff. Programming &amp; Modding — if it has settings, I've probably poked at them. UI/UX Addict — I notice bad spacing before I notice bad code. AI-Assisted Workflows — pairing with Claude to plan, refactor, and ship." />
+<img width="100%" src="assets/gtk/albums.svg" alt="Interests include exploring Linux distributions, automating tasks with Bash and Zsh, programming and modding, designing easy-to-use interfaces, and using Claude Code to plan changes and refactor code." />
 </p>
 
 <br>
 
-<h2 align="center">Stats</h2>
+<h2 align="center">GitHub stats</h2>
 
 <p align="center">
 <picture>
@@ -63,7 +62,7 @@ pairing with Claude to move faster without losing the details I care about.
 
 <div align="center">
 
-<sub><b>DISTROS I'VE RUN INTO THE GROUND</b></sub>
+<sub><b>Linux distributions</b></sub>
 
 <img src="https://img.shields.io/badge/Ubuntu-303030?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
 <img src="https://img.shields.io/badge/Arch_Linux-303030?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="Arch Linux" />
@@ -72,7 +71,7 @@ pairing with Claude to move faster without losing the details I care about.
 <img src="https://img.shields.io/badge/Linux_Mint-303030?style=for-the-badge&logo=linuxmint&logoColor=87CF3E" alt="Linux Mint" />
 <img src="https://img.shields.io/badge/Kali_Linux-303030?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />
 
-<sub><b>DAILY DRIVERS</b></sub>
+<sub><b>Everyday tools</b></sub>
 
 <img src="https://img.shields.io/badge/Linux-303030?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
 <img src="https://img.shields.io/badge/Windows-303030?style=for-the-badge&logo=windows&logoColor=0078D6" alt="Windows" />
@@ -85,7 +84,7 @@ pairing with Claude to move faster without losing the details I care about.
 <img src="https://img.shields.io/badge/CSS3-303030?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
 <img src="https://img.shields.io/badge/Markdown-303030?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 
-<sub><b>CO-PILOTS</b></sub>
+<sub><b>AI tools</b></sub>
 
 <img src="https://img.shields.io/badge/Claude-303030?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
 <img src="https://img.shields.io/badge/ChatGPT-303030?style=for-the-badge&logo=openai&logoColor=74AA9C" alt="ChatGPT" />
@@ -98,7 +97,7 @@ pairing with Claude to move faster without losing the details I care about.
 <h2 align="center">Storage</h2>
 
 <p align="center">
-<img width="100%" src="assets/gtk/storage.svg" alt="df -h ~/Pictures: /dev/sda1, 15G size, 14.2G used, 95% full — mostly screenshots of terminal themes I'll never actually use. echo: thanks for stopping by — grab a terminal, let's build something cool." />
+<img width="100%" src="assets/gtk/storage.svg" alt="Terminal disk usage for ~/Pictures. Screenshots of terminal themes account for most of the 14.2 GB used out of 15 GB (95%). Thanks for visiting." />
 </p>
 
 <br>
@@ -108,6 +107,6 @@ pairing with Claude to move faster without losing the details I care about.
 <a href="https://discord.gg/invite/CJzTJsrFpU"><img src="https://img.shields.io/badge/Discord-Join_the_server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord server" /></a>
 <a href="https://www.linkedin.com/in/kyle-perez-b785341a4/"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
-<sub>🐧 Tux approved, distro agnostic &nbsp;·&nbsp; 🤖 drafted and iterated on with <a href="https://claude.com/claude-code">Claude Code</a></sub>
+<sub>This profile was created with help from <a href="https://claude.com/claude-code">Claude Code</a>.</sub>
 
 </div>

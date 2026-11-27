@@ -179,11 +179,11 @@ class Term:
 # ── header: whoami ──────────────────────────────────────────────────────────
 t = Term()
 t.cmd("whoami")
-t.out([("niruxxdaboi", GREEN, 700), (" — a friendly nerd who likes to tinker", FG)])
+t.out([("niruxxdaboi", GREEN, 700)])
 t.cmd("cat ~/.interests")
-t.out([("Linux", YELLOW), (" + ", DIM), ("Windows", BLUE), (" + ", DIM), ("Open Source", GREEN),
-       ("  ·  ", DIM), ("UI/UX addict", PURPLE), ("  ·  ", DIM), ("now pairing with Claude Code", ORANGE)])
-t.out([("# Arch, Ubuntu, Debian, Fedora — pick one, I've probably broken it", DIM)])
+t.out([("Linux", YELLOW), (" + ", DIM), ("Windows", BLUE), (" + ", DIM), ("Open source", GREEN),
+       ("  ·  ", DIM), ("UI/UX design", PURPLE), ("  ·  ", DIM), ("Claude Code", ORANGE)])
+t.out([("# Distributions include Arch Linux, Ubuntu, Debian, and Fedora", DIM)])
 t.final_prompt()
 open(f"{OUT}/header.svg", "w").write(t.svg("niruxxdaboi@localhost: ~", "Console"))
 
@@ -197,10 +197,10 @@ info = [
     [("─" * 21, DIM)],
     [("OS", BLUE, 700), (": Arch Linux + Windows 11 (dual-boot)", FG)],
     [("Shell", BLUE, 700), (": zsh", FG)],
-    [("WM/DE", BLUE, 700), (": pixel-perfect or bust", FG)],
-    [("Uptime", BLUE, 700), (": however long it takes to fix one more thing", FG)],
-    [("Co-pilot", BLUE, 700), (": Claude Code", FG)],
-    [("Location", BLUE, 700), (": between a terminal and a design file", FG)],
+    [("Customization", BLUE, 700), (": Desktop and terminal themes", FG)],
+    [("Scripting", BLUE, 700), (": Bash and Zsh", FG)],
+    [("AI tool", BLUE, 700), (": Claude Code", FG)],
+    [("Projects", BLUE, 700), (": Personal websites", FG)],
 ]
 top = t.row
 ix = t.x0 + 18 * CW
@@ -238,11 +238,11 @@ t.css.append(f".lvl{{transform-box:fill-box;transform-origin:left;animation:lvl 
 t.parts.append(t.text("14.2 / 15 GB", t.x0 + lw + 2 * CW, t.y(), DIM, None, "fade", fill_start + 1.2))
 t.t += 1.4
 t.row += 1
-t.out([("# mostly screenshots of terminal themes I'll never actually use", DIM)])
+t.out([("# Mostly screenshots of terminal themes", DIM)])
 t.t += .3
 t.row += .4
-t.cmd('echo "thanks for stopping by — grab a terminal, let\'s build something cool"')
-t.out([("thanks for stopping by — grab a terminal, let's build something cool", FG)])
+t.cmd('echo "Thanks for visiting."')
+t.out([("Thanks for visiting.", FG)])
 t.final_prompt()
 svg = t.svg("Disk Usage", "Console")
 svg = svg.replace("<defs>", '<defs>\n  <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#ffbe6f"/>'
@@ -251,18 +251,18 @@ open(f"{OUT}/storage.svg", "w").write(svg)
 
 # ── interests: GTK boxed list (light, follows dark mode) ─────────────────────
 rows = [
-    ("svg:<path d=\"M28 20a8 8 0 1 1-2.3-5.7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20.7 14.3H25.7V9.3\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "#e66100", "Distro Hopper", "Ubuntu, Arch, Debian, Fedora — if it boots, I've probably broken it at least once.", ["3 devices", "updated daily"]),
-    (">_", "#1c71d8", "Bash / Zsh Scripting", "Automating the boring stuff, one shell script at a time.", ["∞ aliases", "0 regrets"]),
-    ("{ }", "#c88800", "Programming & Modding", "If it has settings, I've probably poked at them.", ["config files", "heavily edited"]),
-    ("svg:<rect x=\"11\" y=\"12\" width=\"18\" height=\"16\" rx=\"3\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M11 17.5h18M17 17.5V28\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "#813d9c", "UI/UX Addict", "I notice bad spacing before I notice bad code.", ["1px off", "still bothers me"]),
-    ("svg:<path d=\"M20 9.5Q21.2 18.8 30.5 20Q21.2 21.2 20 30.5Q18.8 21.2 9.5 20Q18.8 18.8 20 9.5Z\" fill=\"#fff\"/>", "#c64600", "AI-Assisted Workflows", "Pairing with Claude to plan, refactor, and ship — the ideas stay mine, the busywork doesn't.", ["1 co-pilot", "zero context switches"]),
+    ("svg:<path d=\"M28 20a8 8 0 1 1-2.3-5.7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20.7 14.3H25.7V9.3\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "#e66100", "Linux Distributions", "I try different Linux setups, including Ubuntu, Arch, Debian, and Fedora.", ["desktop setup", "system configuration"]),
+    (">_", "#1c71d8", "Shell Scripting", "I use shell scripts and aliases to automate recurring tasks.", ["Bash", "Zsh"]),
+    ("{ }", "#c88800", "Programming & Modding", "I write code and customize the software I use.", ["config files", "mods"]),
+    ("svg:<rect x=\"11\" y=\"12\" width=\"18\" height=\"16\" rx=\"3\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M11 17.5h18M17 17.5V28\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "#813d9c", "UI/UX Design", "I pay attention to spacing and how easily people can find what they need.", ["layout", "navigation"]),
+    ("svg:<path d=\"M20 9.5Q21.2 18.8 30.5 20Q21.2 21.2 20 30.5Q18.8 21.2 9.5 20Q18.8 18.8 20 9.5Z\" fill=\"#fff\"/>", "#c64600", "AI-Assisted Development", "I use Claude Code to plan changes, refactor code, and prepare releases.", ["planning", "refactoring"]),
 ]
 RH, GX = 86, M + 28
 GW = W - 56
 gy = M + HB + 28
 parts = [
     f'<text class="sans gh" x="{GX + 4}" y="{gy + 6}" font-size="15" font-weight="700" fill="#2e3436">Albums</text>',
-    f'<text class="sans gd" x="{GX + 4}" y="{gy + 26}" font-size="13" fill="rgba(0,0,0,.55)">Things I keep coming back to</text>',
+    f'<text class="sans gd" x="{GX + 4}" y="{gy + 26}" font-size="13" fill="rgba(0,0,0,.55)">What I work on in my spare time</text>',
 ]
 ly = gy + 42
 lh = RH * len(rows)

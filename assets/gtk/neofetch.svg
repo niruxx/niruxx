@@ -45,14 +45,14 @@
     <text class="mono fade" x="200.0" y="158" fill="#ffffff" style="animation-delay:1.91s" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs">: Arch Linux + Windows 11 (dual-boot)</text>
     <text class="mono fade" x="183.2" y="180" fill="#99c1f1" font-weight="700" style="animation-delay:1.99s" xml:space="preserve" textLength="42.0" lengthAdjust="spacingAndGlyphs">Shell</text>
     <text class="mono fade" x="225.2" y="180" fill="#ffffff" style="animation-delay:1.99s" xml:space="preserve" textLength="42.0" lengthAdjust="spacingAndGlyphs">: zsh</text>
-    <text class="mono fade" x="183.2" y="202" fill="#99c1f1" font-weight="700" style="animation-delay:2.07s" xml:space="preserve" textLength="42.0" lengthAdjust="spacingAndGlyphs">WM/DE</text>
-    <text class="mono fade" x="225.2" y="202" fill="#ffffff" style="animation-delay:2.07s" xml:space="preserve" textLength="193.2" lengthAdjust="spacingAndGlyphs">: pixel-perfect or bust</text>
-    <text class="mono fade" x="183.2" y="224" fill="#99c1f1" font-weight="700" style="animation-delay:2.15s" xml:space="preserve" textLength="50.4" lengthAdjust="spacingAndGlyphs">Uptime</text>
-    <text class="mono fade" x="233.6" y="224" fill="#ffffff" style="animation-delay:2.15s" xml:space="preserve" textLength="378.0" lengthAdjust="spacingAndGlyphs">: however long it takes to fix one more thing</text>
-    <text class="mono fade" x="183.2" y="246" fill="#99c1f1" font-weight="700" style="animation-delay:2.23s" xml:space="preserve" textLength="67.2" lengthAdjust="spacingAndGlyphs">Co-pilot</text>
-    <text class="mono fade" x="250.4" y="246" fill="#ffffff" style="animation-delay:2.23s" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">: Claude Code</text>
-    <text class="mono fade" x="183.2" y="268" fill="#99c1f1" font-weight="700" style="animation-delay:2.31s" xml:space="preserve" textLength="67.2" lengthAdjust="spacingAndGlyphs">Location</text>
-    <text class="mono fade" x="250.4" y="268" fill="#ffffff" style="animation-delay:2.31s" xml:space="preserve" textLength="319.2" lengthAdjust="spacingAndGlyphs">: between a terminal and a design file</text>
+    <text class="mono fade" x="183.2" y="202" fill="#99c1f1" font-weight="700" style="animation-delay:2.07s" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">Customization</text>
+    <text class="mono fade" x="292.4" y="202" fill="#ffffff" style="animation-delay:2.07s" xml:space="preserve" textLength="243.6" lengthAdjust="spacingAndGlyphs">: Desktop and terminal themes</text>
+    <text class="mono fade" x="183.2" y="224" fill="#99c1f1" font-weight="700" style="animation-delay:2.15s" xml:space="preserve" textLength="75.6" lengthAdjust="spacingAndGlyphs">Scripting</text>
+    <text class="mono fade" x="258.8" y="224" fill="#ffffff" style="animation-delay:2.15s" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">: Bash and Zsh</text>
+    <text class="mono fade" x="183.2" y="246" fill="#99c1f1" font-weight="700" style="animation-delay:2.23s" xml:space="preserve" textLength="58.8" lengthAdjust="spacingAndGlyphs">AI tool</text>
+    <text class="mono fade" x="242.0" y="246" fill="#ffffff" style="animation-delay:2.23s" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">: Claude Code</text>
+    <text class="mono fade" x="183.2" y="268" fill="#99c1f1" font-weight="700" style="animation-delay:2.31s" xml:space="preserve" textLength="67.2" lengthAdjust="spacingAndGlyphs">Projects</text>
+    <text class="mono fade" x="250.4" y="268" fill="#ffffff" style="animation-delay:2.31s" xml:space="preserve" textLength="159.6" lengthAdjust="spacingAndGlyphs">: Personal websites</text>
     <rect class="fade" style="animation-delay:2.39s" x="183.2" y="283.7" width="25.2" height="18" fill="#3d3846"/>
     <rect class="fade" style="animation-delay:2.44s" x="208.4" y="283.7" width="25.2" height="18" fill="#f66151"/>
     <rect class="fade" style="animation-delay:2.49s" x="233.6" y="283.7" width="25.2" height="18" fill="#8ff0a4"/>
