@@ -52,12 +52,52 @@
         min-width: 320px;
         min-height: 100vh;
         margin: 0;
-        padding: 2rem 1rem;
+        padding: 3.5rem 1rem 1.5rem;
         place-items: center;
         background:
           radial-gradient(ellipse at 50% 0%, #3584e426, transparent 40rem),
           var(--page);
         color: var(--text);
+      }
+
+      .system-bar {
+        position: fixed;
+        z-index: 2;
+        inset: 0 0 auto;
+        display: flex;
+        height: 32px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 0.9rem;
+        background: #303030;
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 700;
+        box-shadow: 0 1px 3px #00000030;
+      }
+
+      .activities {
+        color: #ffffff;
+      }
+
+      .panel-title {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        font-weight: 600;
+      }
+
+      .panel-status {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        color: #deddda;
+      }
+
+      .panel-status svg {
+        width: 14px;
+        height: 14px;
+        fill: currentColor;
       }
 
       a {
@@ -93,17 +133,73 @@
 
       .window-controls {
         position: absolute;
-        left: 1rem;
+        right: 0.65rem;
         display: flex;
-        gap: 0.45rem;
+        gap: 0.2rem;
       }
 
-      .window-controls span {
-        width: 10px;
-        height: 10px;
-        border: 1px solid #00000020;
+      .window-control {
+        position: relative;
+        display: grid;
+        width: 25px;
+        height: 25px;
+        padding: 0;
+        place-items: center;
+        border: 0;
         border-radius: 50%;
-        background: #9a9996;
+        background: transparent;
+        color: var(--text);
+        cursor: default;
+      }
+
+      .control-dot,
+      .control-symbol {
+        grid-area: 1 / 1;
+        transition:
+          opacity 180ms ease,
+          transform 180ms ease;
+      }
+
+      .control-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--muted);
+      }
+
+      .control-symbol {
+        width: 11px;
+        height: 11px;
+        fill: none;
+        opacity: 0;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.8;
+        transform: scale(0.65);
+      }
+
+      .window-control:hover,
+      .window-control:focus-visible {
+        background: #00000012;
+      }
+
+      .window-control--close:hover,
+      .window-control--close:focus-visible {
+        background: #e01b24;
+        color: #ffffff;
+      }
+
+      .window-control:hover .control-dot,
+      .window-control:focus-visible .control-dot {
+        opacity: 0;
+        transform: scale(0.4);
+      }
+
+      .window-control:hover .control-symbol,
+      .window-control:focus-visible .control-symbol {
+        opacity: 1;
+        transform: scale(1);
       }
 
       .window-content {
@@ -252,11 +348,15 @@
 
       @media (max-width: 420px) {
         body {
-          padding: 1rem 0.65rem;
+          padding: 3rem 0.65rem 1rem;
         }
 
         .window-content {
           padding-top: 1.8rem;
+        }
+
+        .system-bar {
+          padding-inline: 0.65rem;
         }
       }
 
@@ -265,17 +365,38 @@
         *::before,
         *::after {
           scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
           transition-duration: 0.01ms !important;
         }
       }
     </style>
   </head>
   <body>
+    <header class="system-bar" aria-label="Desktop top bar">
+      <span class="activities">Activities</span>
+      <span class="panel-title">Links</span>
+      <span class="panel-status" aria-label="System status">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 8.8a16 16 0 0 1 22 0l-2.1 2.1a13 13 0 0 0-17.8 0L1 8.8Zm4.2 4.2a9.9 9.9 0 0 1 13.6 0l-2.1 2.1a6.9 6.9 0 0 0-9.4 0l-2.1-2.1ZM12 17l3 3h-6l3-3Z"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3Zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-9v2.1a7 7 0 0 1 0 13.8V21a9 9 0 0 0 0-18Z"/></svg>
+      </span>
+    </header>
+
     <main class="window" aria-labelledby="profile-name">
       <header class="titlebar">
-        <span class="window-controls" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </span>
+        <div class="window-controls" aria-label="Decorative window controls">
+          <button class="window-control" type="button" aria-label="Minimize (visual only)" title="Minimize (visual only)">
+            <span class="control-dot" aria-hidden="true"></span>
+            <svg class="control-symbol" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8"/></svg>
+          </button>
+          <button class="window-control" type="button" aria-label="Maximize (visual only)" title="Maximize (visual only)">
+            <span class="control-dot" aria-hidden="true"></span>
+            <svg class="control-symbol" viewBox="0 0 12 12" aria-hidden="true"><rect x="2.2" y="2.2" width="7.6" height="7.6" rx="1"/></svg>
+          </button>
+          <button class="window-control window-control--close" type="button" aria-label="Close (visual only)" title="Close (visual only)">
+            <span class="control-dot" aria-hidden="true"></span>
+            <svg class="control-symbol" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 3 6 6M9 3 3 9"/></svg>
+          </button>
+        </div>
         <span>niruxxdaboi — Links</span>
       </header>
 
@@ -358,6 +479,43 @@
             <span class="social-copy">
               <span class="social-name">Instagram</span>
               <span class="social-detail">@niruxxdaboi</span>
+            </span>
+            <svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+          </a>
+
+          <a
+            class="social-link"
+            href="https://www.youtube.com/@niruxxdaboiyt"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="--brand: #ff0000"
+          >
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M23.5 7.19a3 3 0 0 0-2.11-2.13C19.5 4.5 12 4.5 12 4.5s-7.5 0-9.39.56A3 3 0 0 0 .5 7.19 31.6 31.6 0 0 0 0 12c0 1.62.15 3.24.5 4.81a3 3 0 0 0 2.11 2.13C4.5 19.5 12 19.5 12 19.5s7.5 0 9.39-.56a3 3 0 0 0 2.11-2.13c.35-1.57.5-3.19.5-4.81 0-1.62-.15-3.24-.5-4.81ZM9.6 15.4V8.6l6.2 3.4-6.2 3.4Z"/></svg>
+            </span>
+            <span class="social-copy">
+              <span class="social-name">YouTube</span>
+              <span class="social-detail">@niruxxdaboiyt</span>
+            </span>
+            <svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+          </a>
+
+          <a
+            class="social-link"
+            href="https://www.reddit.com/user/NiRuX_/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="--brand: #ff4500"
+          >
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+                <path d="M20.5 12.5c0-1.1-.9-2-2-2-.6 0-1.1.3-1.5.7a9.3 9.3 0 0 0-4.1-1.3l.7-3.1 2.1.4a1.5 1.5 0 1 0 .2-1.2l-2.8-.5a.6.6 0 0 0-.7.5l-.9 4a9.3 9.3 0 0 0-4.5 1.3A2 2 0 1 0 4 14.5c0 2.7 3.6 4.9 8 4.9s8-2.2 8-4.9c0-.7-.3-1.4-.8-2Z"/>
+                <path d="M9 14.7h.1M15 14.7h.1M9.5 17c.7.5 1.5.7 2.5.7s1.8-.2 2.5-.7"/>
+              </svg>
+            </span>
+            <span class="social-copy">
+              <span class="social-name">Reddit</span>
+              <span class="social-detail">u/NiRuX_</span>
             </span>
             <svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
           </a>
