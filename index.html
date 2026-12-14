@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Kyle Perez Correa's corner of the web: personal projects, Linux, and interface design."
+    />
+    <meta name="theme-color" content="#10131a" />
+    <title>Kyle Perez Correa — Personal Website</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        background: #10131a;
+        color: #eef0f6;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        --muted: #a4abba;
+        --accent: #9cafff;
+        --surface: #191e29;
+        --border: #2b3241;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 6rem;
+      }
+
+      body {
+        min-width: 320px;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 75% 4%, #202c4a 0, transparent 38rem),
+          #10131a;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+
+      .shell {
+        width: min(100% - 3rem, 1024px);
+        margin-inline: auto;
+      }
+
+      .site-header {
+        display: flex;
+        min-height: 76px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        border-bottom: 1px solid #ffffff12;
+      }
+
+      .brand {
+        color: #fff;
+        font-size: 0.96rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+      }
+
+      .nav {
+        display: flex;
+        gap: clamp(1rem, 4vw, 2rem);
+      }
+
+      .nav a {
+        color: var(--muted);
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition: color 160ms ease;
+      }
+
+      .nav a:hover {
+        color: #fff;
+      }
+
+      main {
+        padding-block: clamp(4.5rem, 12vw, 8rem);
+      }
+
+      .intro {
+        max-width: 720px;
+        padding-bottom: clamp(4rem, 10vw, 7rem);
+      }
+
+      .eyebrow {
+        margin: 0 0 1.25rem;
+        color: var(--accent);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: 700px;
+        margin: 0;
+        font-size: clamp(2.7rem, 8vw, 5.5rem);
+        font-weight: 650;
+        letter-spacing: -0.065em;
+        line-height: 1.02;
+      }
+
+      .lead {
+        max-width: 590px;
+        margin: 1.5rem 0 0;
+        color: var(--muted);
+        font-size: clamp(1.05rem, 2.5vw, 1.2rem);
+        line-height: 1.75;
+      }
+
+      .intro-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        margin-top: 2rem;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 46px;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.7rem 1rem;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #ffffff08;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition:
+          background 160ms ease,
+          border-color 160ms ease,
+          transform 160ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        border-color: #56627d;
+        background: #ffffff12;
+      }
+
+      .button.primary {
+        border-color: #a9b8ff;
+        background: #a9b8ff;
+        color: #171b27;
+      }
+
+      .button.primary:hover {
+        border-color: #c1ccff;
+        background: #c1ccff;
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: clamp(1.65rem, 4vw, 2.2rem);
+        letter-spacing: -0.045em;
+      }
+
+      .section-note {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .project {
+        display: flex;
+        min-height: 240px;
+        flex-direction: column;
+        padding: 1.35rem;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: linear-gradient(145deg, #1d2330, var(--surface));
+        transition:
+          transform 180ms ease,
+          border-color 180ms ease;
+      }
+
+      .project:hover {
+        transform: translateY(-4px);
+        border-color: #596584;
+      }
+
+      .project-type {
+        margin: 0 0 1rem;
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .project h3 {
+        margin: 0;
+        font-size: 1.2rem;
+        letter-spacing: -0.025em;
+      }
+
+      .project p:not(.project-type) {
+        margin: 0.7rem 0 1.3rem;
+        color: var(--muted);
+        font-size: 0.92rem;
+        line-height: 1.65;
+      }
+
+      .project-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-top: auto;
+        color: #d3dbff;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .project-link:hover {
+        color: #fff;
+      }
+
+      .about {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr;
+        gap: 2rem;
+        margin-top: clamp(4rem, 10vw, 7rem);
+        padding: 1.6rem 0;
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .about p {
+        max-width: 580px;
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.8;
+      }
+
+      .site-footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-block: 1.5rem 2rem;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      .site-footer p {
+        margin: 0;
+      }
+
+      @media (max-width: 720px) {
+        .projects {
+          grid-template-columns: 1fr;
+        }
+
+        .project {
+          min-height: 0;
+        }
+
+        .about {
+          grid-template-columns: 1fr;
+          gap: 0.8rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .shell {
+          width: min(100% - 2rem, 1024px);
+        }
+
+        .site-header {
+          min-height: 68px;
+        }
+
+        .nav {
+          gap: 1rem;
+        }
+
+        .nav a {
+          font-size: 0.82rem;
+        }
+
+        .section-heading {
+          align-items: start;
+          flex-direction: column;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header shell">
+      <a class="brand" href="#home">Kyle Perez Correa</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="shell" id="home">
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="eyebrow">Hello, I'm Kyle</p>
+        <h1 id="intro-title">Curious about computers. Always making something.</h1>
+        <p class="lead">
+          I enjoy exploring Linux, automating everyday tasks, and designing
+          interfaces that feel clear and easy to use. Here are a few things
+          I’ve been working on.
+        </p>
+        <div class="intro-links">
+          <a class="button primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a
+            class="button"
+            href="https://github.com/niruxx"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Visit my GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">A few projects</h2>
+          <p class="section-note">Small tools and experiments</p>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <p class="project-type">Web tool</p>
+            <h3>Linux Permissions Calculator</h3>
+            <p>
+              Build a chmod command visually and see symbolic and octal
+              permissions update as you go.
+            </p>
+            <a class="project-link" href="personal/linux-attributes-calculator/">
+              Open the calculator <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="project">
+            <p class="project-type">Personal site</p>
+            <h3>Links</h3>
+            <p>
+              A simple, responsive page that brings my social profiles and
+              contact links together.
+            </p>
+            <a class="project-link" href="personal/linktree-personal/">
+              Visit the links page <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="project">
+            <p class="project-type">Browser startpage</p>
+            <h3>Midnight Brew</h3>
+            <p>
+              A customizable startpage with quick links, search, a live clock,
+              and a calm night-inspired theme.
+            </p>
+            <a class="project-link" href="personal/startpage-personal/">
+              Open the startpage <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">A little about me</h2>
+        <p>
+          I like trying different Linux distributions, customizing my setup,
+          and writing scripts for tasks I do often. I’m also interested in
+          thoughtful interface design and open-source projects.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer shell" id="contact">
+      <p>Made with care by Kyle Perez Correa.</p>
+      <p>
+        <a href="https://github.com/niruxx" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true"> · </span>
+        <a href="https://www.linkedin.com/in/kyle-perez-b785341a4/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </footer>
+  </body>
+</html>
