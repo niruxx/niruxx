@@ -77,14 +77,18 @@
       }
 
       .activities {
+        display: grid;
+        width: 28px;
+        height: 28px;
+        place-items: center;
+        border-radius: 6px;
         color: #ffffff;
       }
 
-      .panel-title {
-        position: absolute;
-        left: 50%;
-        transform: translateX(-50%);
-        font-weight: 600;
+      .activities svg {
+        width: 18px;
+        height: 18px;
+        fill: currentColor;
       }
 
       .panel-status {
@@ -373,8 +377,19 @@
   </head>
   <body>
     <header class="system-bar" aria-label="Desktop top bar">
-      <span class="activities">Activities</span>
-      <span class="panel-title">Links</span>
+      <span class="activities" role="img" aria-label="GNOME 51 Activities">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="6" cy="6" r="1.7" />
+          <circle cx="12" cy="6" r="1.7" />
+          <circle cx="18" cy="6" r="1.7" />
+          <circle cx="6" cy="12" r="1.7" />
+          <circle cx="12" cy="12" r="1.7" />
+          <circle cx="18" cy="12" r="1.7" />
+          <circle cx="6" cy="18" r="1.7" />
+          <circle cx="12" cy="18" r="1.7" />
+          <circle cx="18" cy="18" r="1.7" />
+        </svg>
+      </span>
       <span class="panel-status" aria-label="System status">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 8.8a16 16 0 0 1 22 0l-2.1 2.1a13 13 0 0 0-17.8 0L1 8.8Zm4.2 4.2a9.9 9.9 0 0 1 13.6 0l-2.1 2.1a6.9 6.9 0 0 0-9.4 0l-2.1-2.1ZM12 17l3 3h-6l3-3Z"/></svg>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3Zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-9v2.1a7 7 0 0 1 0 13.8V21a9 9 0 0 0 0-18Z"/></svg>
