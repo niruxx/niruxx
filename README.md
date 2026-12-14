@@ -4,14 +4,13 @@
 
 <br>
 
-<img width="100%" src="assets/gtk/header.svg" alt="GNOME Console showing the username niruxxdaboi and interests in Linux, Windows, open source, UI/UX design, and Claude Code." />
+<img width="100%" src="assets/gtk/header.svg" alt="GNOME Console showing the username niruxxdaboi and interests in Linux, Windows, open source, and UI/UX design." />
 
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=niruxx&color=3584e4&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 <a href="https://discord.gg/invite/CJzTJsrFpU"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="https://www.linkedin.com/in/kyle-perez-b785341a4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Built_with-Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Built with Claude Code" /></a>
 
 </div>
 
@@ -25,7 +24,7 @@ I also enjoy designing interfaces and figuring out how small changes to a layout
 </p>
 
 <p align="center">
-<img width="100%" src="assets/gtk/neofetch.svg" alt="Neofetch summary for niruxxdaboi. Arch Linux and Windows 11 in a dual-boot setup, Zsh shell, desktop and terminal themes, Bash and Zsh scripting, Claude Code, and personal websites." />
+<img width="100%" src="assets/gtk/neofetch.svg" alt="Neofetch summary for niruxxdaboi. Arch Linux and Windows 11 in a dual-boot setup, Zsh shell, desktop and terminal themes, Bash and Zsh scripting, and personal websites." />
 </p>
 
 <br>
@@ -33,7 +32,7 @@ I also enjoy designing interfaces and figuring out how small changes to a layout
 <h2 align="center">Interests</h2>
 
 <p align="center">
-<img width="100%" src="assets/gtk/albums.svg" alt="Interests include exploring Linux distributions, automating tasks with Bash and Zsh, programming and modding, designing easy-to-use interfaces, and using Claude Code to plan changes and refactor code." />
+<img width="100%" src="assets/gtk/albums.svg" alt="Interests include exploring Linux distributions, automating tasks with Bash and Zsh, programming and modding, and designing easy-to-use interfaces." />
 </p>
 
 <br>
@@ -84,12 +83,6 @@ I also enjoy designing interfaces and figuring out how small changes to a layout
 <img src="https://img.shields.io/badge/CSS3-303030?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
 <img src="https://img.shields.io/badge/Markdown-303030?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 
-<sub><b>AI tools</b></sub>
-
-<img src="https://img.shields.io/badge/Claude-303030?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
-<img src="https://img.shields.io/badge/ChatGPT-303030?style=for-the-badge&logo=openai&logoColor=74AA9C" alt="ChatGPT" />
-<img src="https://img.shields.io/badge/GitHub_Copilot-303030?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-
 </div>
 
 <br>
@@ -106,7 +99,5 @@ I also enjoy designing interfaces and figuring out how small changes to a layout
 
 <a href="https://discord.gg/invite/CJzTJsrFpU"><img src="https://img.shields.io/badge/Discord-Join_the_server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord server" /></a>
 <a href="https://www.linkedin.com/in/kyle-perez-b785341a4/"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-
-<sub>This profile was created with help from <a href="https://claude.com/claude-code">Claude Code</a>.</sub>
 
 </div>
