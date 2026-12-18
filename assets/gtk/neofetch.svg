@@ -49,8 +49,8 @@
     <text class="mono fade" x="292.4" y="202" fill="#ffffff" style="animation-delay:2.07s" xml:space="preserve" textLength="243.6" lengthAdjust="spacingAndGlyphs">: Desktop and terminal themes</text>
     <text class="mono fade" x="183.2" y="224" fill="#99c1f1" font-weight="700" style="animation-delay:2.15s" xml:space="preserve" textLength="75.6" lengthAdjust="spacingAndGlyphs">Scripting</text>
     <text class="mono fade" x="258.8" y="224" fill="#ffffff" style="animation-delay:2.15s" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">: Bash and Zsh</text>
-    <text class="mono fade" x="183.2" y="246" fill="#99c1f1" font-weight="700" style="animation-delay:2.23s" xml:space="preserve" textLength="58.8" lengthAdjust="spacingAndGlyphs">AI tool</text>
-    <text class="mono fade" x="242.0" y="246" fill="#ffffff" style="animation-delay:2.23s" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">: Claude Code</text>
+    <text class="mono fade" x="183.2" y="246" fill="#99c1f1" font-weight="700" style="animation-delay:2.23s" xml:space="preserve" textLength="58.8" lengthAdjust="spacingAndGlyphs">Web dev</text>
+    <text class="mono fade" x="242.0" y="246" fill="#ffffff" style="animation-delay:2.23s" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">: HTML5 + CSS</text>
     <text class="mono fade" x="183.2" y="268" fill="#99c1f1" font-weight="700" style="animation-delay:2.31s" xml:space="preserve" textLength="67.2" lengthAdjust="spacingAndGlyphs">Projects</text>
     <text class="mono fade" x="250.4" y="268" fill="#ffffff" style="animation-delay:2.31s" xml:space="preserve" textLength="159.6" lengthAdjust="spacingAndGlyphs">: Personal websites</text>
     <rect class="fade" style="animation-delay:2.39s" x="183.2" y="283.7" width="25.2" height="18" fill="#3d3846"/>

@@ -4,7 +4,7 @@
 
 <br>
 
-<img width="100%" src="assets/gtk/header.svg" alt="GNOME Console showing the username niruxxdaboi and interests in Linux, Windows, open source, and UI/UX design." />
+<img width="100%" src="assets/gtk/header.svg" alt="GNOME Console showing the username niruxxdaboi and interests in Linux, Windows, open source, UI/UX design, and web development." />
 
 <br>
 
@@ -19,12 +19,13 @@
 <h2 align="center">About me</h2>
 
 <p align="center">
-I like trying different Linux distributions, customizing my setup, and writing scripts for tasks I do often.<br>
-I also enjoy designing interfaces and figuring out how small changes to a layout can make it easier to use.
+I’m niruxxdaboi. I dual-boot Arch Linux and Windows 11, and I’m always trying out new terminal themes.<br>
+When I keep typing the same commands, I turn them into a Bash script or a Zsh alias.<br>
+I also build personal websites and experiment with spacing, typography, and navigation.
 </p>
 
 <p align="center">
-<img width="100%" src="assets/gtk/neofetch.svg" alt="Neofetch summary for niruxxdaboi. Arch Linux and Windows 11 in a dual-boot setup, Zsh shell, desktop and terminal themes, Bash and Zsh scripting, and personal websites." />
+<img width="100%" src="assets/gtk/neofetch.svg" alt="Neofetch summary for niruxxdaboi. Arch Linux and Windows 11 in a dual-boot setup, Zsh shell, desktop and terminal themes, Bash and Zsh scripting, and personal websites built with HTML and CSS." />
 </p>
 
 <br>
@@ -32,7 +33,7 @@ I also enjoy designing interfaces and figuring out how small changes to a layout
 <h2 align="center">Interests</h2>
 
 <p align="center">
-<img width="100%" src="assets/gtk/albums.svg" alt="Interests include exploring Linux distributions, automating tasks with Bash and Zsh, programming and modding, and designing easy-to-use interfaces." />
+<img width="100%" src="assets/gtk/albums.svg" alt="Interests include exploring Linux distributions, automating tasks with Bash and Zsh, programming and modding, designing interfaces, and building personal websites." />
 </p>
 
 <br>
