@@ -15,15 +15,11 @@
 
 <a href="https://github.com/niruxx?tab=overview"><img width="100%" src="https://ghchart.rshah.org/5348ab/niruxx" alt="My GitHub contributions over the past year" /></a>
 
-<details>
-<summary>GitHub stats and streak</summary>
-
 <p align="center">
   <img width="54%" src="https://github-readme-stats.vercel.app/api?username=niruxx&amp;show_icons=true&amp;hide_border=true&amp;border_radius=20&amp;bg_color=13121B&amp;title_color=BEB5FF&amp;icon_color=AFA4FF&amp;text_color=F4F2FF" alt="GitHub stats" />
   <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niruxx&amp;layout=compact&amp;hide_border=true&amp;border_radius=20&amp;bg_color=13121B&amp;title_color=BEB5FF&amp;text_color=F4F2FF" alt="Most used languages" />
   <img width="75%" src="https://streak-stats.demolab.com?user=niruxx&amp;hide_border=true&amp;border_radius=20&amp;background=13121B&amp;ring=BEB5FF&amp;fire=F9CF8F&amp;currStreakLabel=AFA4FF&amp;sideLabels=F4F2FF&amp;currStreakNum=F4F2FF&amp;sideNums=F4F2FF&amp;dates=BEB5FF&amp;stroke=373258" alt="GitHub streak" />
 </p>
-</details>
 
 <details>
 <summary>Software I use and explore</summary>
