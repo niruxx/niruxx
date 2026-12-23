@@ -21,13 +21,10 @@
   <img width="75%" src="https://streak-stats.demolab.com?user=niruxx&amp;hide_border=true&amp;border_radius=20&amp;background=13121B&amp;ring=BEB5FF&amp;fire=F9CF8F&amp;currStreakLabel=AFA4FF&amp;sideLabels=F4F2FF&amp;currStreakNum=F4F2FF&amp;sideNums=F4F2FF&amp;dates=BEB5FF&amp;stroke=373258" alt="GitHub streak" />
 </p>
 
-<details>
-<summary>Software I use and explore</summary>
+### Software I use and explore
 
-- **Linux distributions** · Arch Linux, Ubuntu, Debian, Fedora, Linux Mint and Kali Linux
-- **Other operating system** · macOS
-- **Shells and markup** · Bash, Zsh, HTML, CSS and Markdown
+<img src="assets/niri/distros.svg" alt="Arch Linux, Debian and Fedora" />
 
-</details>
+**Shells and markup** · Bash, Zsh, HTML, CSS and Markdown
 
 <img width="100%" src="assets/niri/storage.svg" alt="My theme screenshots have taken over the Pictures folder. 14.2 GB used out of 15 GB." />
