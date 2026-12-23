@@ -1,0 +1,484 @@
+/* Background colour, opacity and radius are set inline from settings. */
+.orbit-dock {
+  padding: 6px;
+  spacing: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.orbit-dock-box {
+  spacing: 2px;
+}
+
+.orbit-dock .overview-tile.orbit-dock-app,
+.orbit-dock-show-apps {
+  margin: 0;
+  padding: 6px;
+  border-radius: 14px;
+  background: none;
+  box-shadow: none;
+  border: none;
+  transition-duration: 100ms;
+}
+
+.orbit-dock .overview-tile.orbit-dock-app .overview-icon {
+  padding: 0;
+  background: none;
+}
+
+.orbit-dock .overview-tile.orbit-dock-app:hover,
+.orbit-dock-show-apps:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+.orbit-dock .overview-tile.orbit-dock-app:active,
+.orbit-dock .overview-tile.orbit-dock-app:checked,
+.orbit-dock-show-apps:active,
+.orbit-dock-show-apps:checked {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.orbit-dock .overview-tile.orbit-dock-app.orbit-focused {
+  background-color: rgba(255, 255, 255, 0.07);
+}
+
+.orbit-dock-show-apps-icon {
+  color: #fafafb;
+}
+
+/* Running indicators */
+.orbit-dock-indicator {
+  spacing: 3px;
+}
+/* Never use negative margins here: St overflows the size request. The
+   indicator is nudged into the tile padding with a translation in dock.js. */
+
+.orbit-dock-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 99px;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+.orbit-focused .orbit-dock-dot,
+.orbit-focused .orbit-dock-line {
+  background-color: -st-accent-color;
+}
+
+.orbit-dock-line {
+  border-radius: 99px;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+.orbit-dock-indicator.orbit-bottom .orbit-dock-line,
+.orbit-dock-indicator.orbit-top .orbit-dock-line {
+  width: 18px;
+  height: 3px;
+}
+.orbit-dock-indicator.orbit-left .orbit-dock-line,
+.orbit-dock-indicator.orbit-right .orbit-dock-line {
+  width: 3px;
+  height: 18px;
+}
+
+/* Separator between pinned and running apps */
+.orbit-dock-separator {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+.orbit-dock-separator.orbit-horizontal {
+  width: 1px;
+  margin: 8px 4px;
+}
+.orbit-dock-separator.orbit-vertical {
+  height: 1px;
+  margin: 4px 8px;
+}
+
+/* ---- Glass ------------------------------------------------------------- */
+.orbit-dock.orbit-glass-highlight {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10);
+}
+
+/* ---- Top bar ----------------------------------------------------------- */
+/* Orbit draws the bar's background itself (topbar.js). */
+#panel.orbit-top-bar {
+  background-color: transparent;
+}
+/* Keep labels and icons readable when the bar is see-through. */
+#panel.orbit-transparent .panel-button {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+  icon-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+.orbit-app-button .panel-status-menu-box {
+  spacing: 6px;
+}
+
+/* ---- Tray (bottom-left) ------------------------------------------------ */
+.orbit-tray {
+  padding: 4px 6px;
+  spacing: 2px;
+  border-radius: 14px;
+  background-color: rgba(30, 30, 34, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.orbit-tray .orbit-tray-item {
+  padding: 4px 6px;
+  border-radius: 10px;
+}
+.orbit-tray .orbit-tray-item:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+/* ---- Launcher ---------------------------------------------------------- */
+.orbit-launcher {
+  border-radius: 18px;
+  padding: 12px;
+  spacing: 10px;
+  color: #f2f2f4;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+.orbit-launcher-header {
+  spacing: 10px;
+  padding: 2px 4px;
+}
+.orbit-launcher-user {
+  font-weight: bold;
+}
+.orbit-launcher-search {
+  border-radius: 999px;
+  padding: 6px 12px;
+}
+.orbit-launcher-body {
+  spacing: 8px;
+}
+.orbit-launcher-categories {
+  spacing: 2px;
+  padding-right: 4px;
+}
+.orbit-launcher-category,
+.orbit-launcher-app {
+  border-radius: 10px;
+  padding: 6px 10px;
+}
+.orbit-launcher-category:hover,
+.orbit-launcher-category:focus,
+.orbit-launcher-app:hover,
+.orbit-launcher-app:focus {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+.orbit-launcher-category:checked {
+  background-color: st-transparentize(-st-accent-color, 0.55);
+}
+.orbit-launcher-iconlabel,
+.orbit-launcher-app-box {
+  spacing: 10px;
+}
+.orbit-launcher-apps {
+  spacing: 1px;
+}
+.orbit-launcher-app-name {
+  font-weight: 600;
+}
+.orbit-launcher-app-desc {
+  font-size: 0.85em;
+  color: rgba(242, 242, 244, 0.65);
+}
+.orbit-launcher-empty {
+  padding: 24px;
+  color: rgba(242, 242, 244, 0.6);
+}
+.orbit-launcher-power {
+  spacing: 4px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.orbit-launcher-power-button {
+  border-radius: 8px;
+  padding: 6px;
+}
+.orbit-launcher-power-button .orbit-launcher-iconlabel {
+  spacing: 6px;
+}
+.orbit-launcher-power-button:hover,
+.orbit-launcher-power-button:focus,
+.orbit-launcher-power-button:selected {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* ---- Taskbar (dock inside the top bar) -------------------------------- */
+.orbit-taskbar {
+  spacing: 2px;
+  padding: 0 4px;
+}
+.orbit-taskbar-box {
+  spacing: 2px;
+}
+.orbit-taskbar .overview-tile.orbit-dock-app,
+.orbit-taskbar .orbit-dock-show-apps {
+  margin: 2px 0;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: none;
+  box-shadow: none;
+}
+.orbit-taskbar .overview-tile.orbit-dock-app .overview-icon {
+  padding: 0;
+  background: none;
+}
+.orbit-taskbar .overview-tile.orbit-dock-app:hover,
+.orbit-taskbar .orbit-dock-show-apps:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+.orbit-taskbar .overview-tile.orbit-dock-app.orbit-focused {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+/* ---- Launcher: simple style (search · pinned grid · all apps) ---------- */
+.orbit-launcher-simple {
+  padding: 20px 22px 14px;
+  spacing: 14px;
+  border-radius: 14px;
+}
+.orbit-launcher-simple .orbit-launcher-search {
+  padding: 9px 16px;
+}
+.orbit-launcher-section {
+  padding: 0 6px;
+}
+.orbit-launcher-section-title {
+  font-weight: bold;
+}
+.orbit-launcher-toggle {
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.9em;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.orbit-launcher-toggle:hover,
+.orbit-launcher-toggle:focus {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+.orbit-launcher-grid-row {
+  spacing: 4px;
+}
+.orbit-launcher-tile {
+  width: 88px;
+  padding: 10px 4px;
+  border-radius: 8px;
+}
+.orbit-launcher-tile:hover,
+.orbit-launcher-tile:focus {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+.orbit-launcher-tile-box {
+  spacing: 6px;
+}
+.orbit-launcher-tile-name {
+  font-size: 0.85em;
+  text-align: center;
+}
+.orbit-launcher-footer {
+  padding: 10px 6px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.orbit-launcher-footer .orbit-launcher-power {
+  border-top: none;
+  padding-top: 0;
+}
+.orbit-launcher-userbox {
+  spacing: 10px;
+}
+
+/* Modern keeps the rules written for the former "simple" style. */
+.orbit-launcher-modern { padding: 20px 22px 14px; spacing: 14px; border-radius: 14px; }
+.orbit-launcher-modern .orbit-launcher-search { padding: 9px 16px; }
+
+/* ---- Launcher: list view ------------------------------------------------ */
+.orbit-launcher-list { padding: 16px 14px 12px; spacing: 10px; border-radius: 14px; }
+.orbit-launcher-letter {
+  font-size: 0.85em;
+  font-weight: bold;
+  color: -st-accent-color;
+  padding: 10px 10px 2px;
+}
+.orbit-launcher-listview .orbit-launcher-app { padding: 5px 10px; }
+
+/* ---- Launcher: minimal --------------------------------------------------- */
+.orbit-launcher-minimal { padding: 14px; spacing: 10px; border-radius: 16px; }
+.orbit-launcher-minimal-search {
+  font-size: 1.25em;
+  padding: 12px 18px;
+  border-radius: 12px;
+}
+.orbit-launcher-minimal .orbit-launcher-section { padding: 0 8px; }
+.orbit-launcher-minimal .orbit-launcher-section-title {
+  font-size: 0.85em;
+  color: rgba(242, 242, 244, 0.6);
+}
+.orbit-launcher-tile.orbit-icon-only { width: 56px; padding: 8px; }
+
+/* ---- Launcher: two-column (Windows XP layout, GNOME look) -------------- */
+.orbit-launcher-xp { padding: 14px; spacing: 10px; border-radius: 14px; }
+.orbit-xp-header { padding: 2px 4px; }
+.orbit-xp-body { spacing: 10px; }
+.orbit-xp-left { spacing: 4px; }
+.orbit-xp-right {
+  width: 190px;
+  padding: 6px;
+  spacing: 2px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.orbit-xp-place,
+.orbit-xp-category,
+.orbit-xp-allprograms {
+  border-radius: 8px;
+  padding: 5px 10px;
+}
+.orbit-xp-place:hover, .orbit-xp-place:focus,
+.orbit-xp-category:hover, .orbit-xp-category:focus,
+.orbit-xp-allprograms:hover, .orbit-xp-allprograms:focus {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+.orbit-xp-allprograms {
+  font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+.orbit-launcher-xp .orbit-bold { font-weight: bold; }
+.orbit-xp-count {
+  font-size: 0.85em;
+  color: rgba(242, 242, 244, 0.5);
+  padding-right: 6px;
+}
+.orbit-xp-arrow { color: rgba(242, 242, 244, 0.6); }
+.orbit-xp-category-back { border-radius: 8px; padding: 0; }
+.orbit-xp-category-back:hover, .orbit-xp-category-back:focus { background-color: rgba(255, 255, 255, 0.10); }
+.orbit-xp-category-title {
+  spacing: 8px;
+  padding: 6px 10px;
+  font-weight: bold;
+}
+.orbit-xp-separator {
+  height: 1px;
+  margin: 6px 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.orbit-xp-footer {
+  padding: 8px 2px 0;
+  spacing: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.orbit-xp-footer-button {
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+.orbit-xp-footer-button:hover,
+.orbit-xp-footer-button:focus { background-color: rgba(255, 255, 255, 0.12); }
+
+.orbit-launcher-app-pane { spacing: 6px; }
+.orbit-launcher-category-footer {
+  spacing: 6px;
+  padding: 4px 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+.orbit-launcher-category-footer .orbit-launcher-power {
+  padding-top: 0;
+  border-top: none;
+}
+
+/* Arc */
+.orbit-launcher-arc { padding: 12px; }
+.orbit-launcher-arc .orbit-launcher-header { padding: 0; spacing: 14px; }
+.orbit-launcher-arc .orbit-launcher-body { spacing: 12px; }
+.orbit-launcher-arc .orbit-launcher-categories {
+  padding: 4px;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.14);
+}
+.orbit-launcher-arc .orbit-launcher-tile {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+.orbit-launcher-arc .orbit-launcher-tile:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Compact MATE-inspired menus */
+.orbit-launcher-mate-menu, .orbit-launcher-mate-columns { padding: 8px; }
+.orbit-launcher-mate-menu .orbit-launcher-search,
+.orbit-launcher-mate-columns .orbit-launcher-search { border-radius: 7px; }
+.orbit-launcher-mate-columns .orbit-launcher-categories {
+  padding: 4px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+}
+.orbit-launcher-mate-menu .orbit-launcher-category,
+.orbit-launcher-mate-menu .orbit-launcher-app,
+.orbit-launcher-mate-columns .orbit-launcher-category,
+.orbit-launcher-mate-columns .orbit-launcher-app { border-radius: 5px; }
+
+/* Plasma-inspired launcher */
+.orbit-launcher-plasma { padding: 14px; }
+.orbit-launcher-plasma .orbit-launcher-header { padding: 0; }
+.orbit-launcher-plasma .orbit-launcher-search { border-radius: 9px; padding: 8px 12px; }
+.orbit-launcher-plasma .orbit-launcher-body { spacing: 12px; }
+.orbit-launcher-plasma .orbit-launcher-categories {
+  padding: 6px;
+  border-radius: 9px;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+.orbit-launcher-plasma .orbit-launcher-section-title { font-size: 1.15em; }
+
+/* Window previews shared by the standalone dock and integrated taskbar. */
+.orbit-preview-card { padding: 6px; spacing: 6px; }
+.orbit-preview-header { spacing: 8px; }
+.orbit-preview-header StLabel { max-width: 220px; }
+.orbit-preview-close { padding: 5px; border-radius: 6px; }
+.orbit-preview-activate { border-radius: 8px; padding: 4px; background-color: rgba(0,0,0,0.2); }
+.orbit-preview-close:hover, .orbit-preview-close:focus { background-color: #b33434; }
+.orbit-preview-activate:hover, .orbit-preview-activate:focus { background-color: rgba(255,255,255,0.16); }
+
+.orbit-show-desktop { padding: 0 8px; border-left: 1px solid rgba(255,255,255,0.16); }
+.orbit-show-desktop:hover, .orbit-show-desktop:focus { background-color: rgba(255,255,255,0.12); }
+
+.orbit-window-button { spacing: 8px; }
+.orbit-window-title { padding-right: 6px; }
+
+.orbit-number-badge, .orbit-count-badge {
+  padding: 1px 4px; border-radius: 8px; font-size: 10px; font-weight: bold; color: white;
+}
+.orbit-number-badge { background-color: #333; }
+.orbit-count-badge { background-color: #c01c28; }
+.orbit-launcher-progress { width: 32px; height: 4px; margin-bottom: 7px; background-color: #555; }
+.orbit-launcher-progress-fill { background-color: #3584e4; }
+.orbit-dock-app.orbit-urgent { box-shadow: inset 0 0 0 2px #e5a50a; }
+.orbit-dock-places { spacing: 2px; }
+.orbit-dock-place { padding: 6px; border-radius: 10px; }
+.orbit-dock-place:hover, .orbit-dock-place:focus { background-color: rgba(255,255,255,0.12); }
+.orbit-window-spread { background-color: rgba(15,15,20,0.92); }
+.orbit-spread-heading { font-size: 24px; font-weight: bold; color: white; padding-bottom: 20px; }
+.orbit-spread-row { spacing: 16px; }
+.orbit-spread-card { spacing: 8px; padding: 8px; color: white; }
+
+/* Native desktop tiles live in the background group, below application windows. */
+.orbit-desktop-icon { border-radius: 8px; padding: 6px; }
+.orbit-desktop-icon:hover { background-color: rgba(255,255,255,0.12); }
+.orbit-desktop-icon:selected, .orbit-desktop-icon:focus { background-color: rgba(53,132,228,0.42); }
+.orbit-desktop-tile { spacing: 6px; }
+.orbit-desktop-label { text-align: center; }
+
+.orbit-taskbar-panel { color: #f6f5f4; padding: 0; spacing: 2px; }
+.orbit-taskbar-panel .orbit-panel-button { padding: 4px 8px; border-radius: 6px; }
+.orbit-taskbar-panel .orbit-panel-button:hover, .orbit-taskbar-panel .orbit-panel-button:focus { background-color: rgba(255,255,255,0.12); }
+.orbit-taskbar-tray { spacing: 2px; }
+.orbit-taskbar-panel .orbit-taskbar-box { spacing: 2px; }
+
+.orbit-taskbar-panel .panel-button { padding: 0 4px; border-radius: 6px; }
+
+.orbit-launcher-app:selected, .orbit-launcher-tile:selected, .orbit-launcher-category:selected,
+.orbit-launcher-app:focus, .orbit-launcher-tile:focus, .orbit-launcher-category:focus {
+  background-color: rgba(53,132,228,0.4);
+  box-shadow: inset 0 0 0 2px rgba(153,193,241,0.9);
+}
+.orbit-launcher-power { transition-duration: 120ms; }
