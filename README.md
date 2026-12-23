@@ -6,8 +6,6 @@
   <img height="34" src="https://komarev.com/ghpvc/?username=niruxx&amp;color=373258&amp;style=for-the-badge&amp;label=VIEWS" alt="Profile views" />
 </p>
 
-I build [Flamenco Shell](https://github.com/niruxx/Flamenco), a desktop for Biri that also supports Niri and Hyprland.
-
 <picture>
   <source media="(max-width: 600px)" srcset="assets/niri/stacked.svg" />
   <img width="100%" src="assets/niri/workspace.svg" alt="System — Arch Linux, niri, Zsh, HTML and CSS. Flamenco control center — Bash scripting, UI design and web development." />
