@@ -1,10 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="105" viewBox="0 0 1080 105" font-family="DejaVu Sans, sans-serif">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .usage { transform-origin: 426px 45px; animation: fillMeter 1.2s ease-out; }
+  @keyframes fillMeter { from { transform: scaleX(0); } }
+}
+</style>
 <rect x="0" y="0" width="1080" height="105" rx="20" fill="#0b0a10"/>
 <rect x="14" y="13" width="1052" height="79" rx="16" fill="#181720"/>
 <rect x="30" y="26" width="53" height="53" rx="14" fill="#8c7cff"/>
 <path d="M42 41h11l5 5h13v18H42z" stroke="#0b0a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <text x="103" y="61" font-size="26" fill="#fafaff" font-weight="bold">Theme screenshots</text>
 <rect x="426" y="45" width="358" height="15" rx="8" fill="#39354c"/>
-<rect x="426" y="45" width="339" height="15" rx="8" fill="#beb5ff"/>
+<rect class="usage" x="426" y="45" width="339" height="15" rx="8" fill="#beb5ff"/>
 <text x="808" y="61" font-size="23" fill="#dedaf4" >14.2 / 15 GB  ·  95%</text>
 </svg>

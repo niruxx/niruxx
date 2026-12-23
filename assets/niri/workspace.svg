@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="364" viewBox="0 0 1080 364" font-family="DejaVu Sans, sans-serif">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .swatch { animation: reveal .5s ease-out backwards; }
+  @keyframes reveal { from { opacity: .3; transform: translateY(8px); } }
+}
+</style>
 <rect x="0" y="0" width="1080" height="364" rx="22" fill="#0b0a10"/>
 <rect x="14" y="14" width="522" height="336" rx="23" fill="#8c7cff"/>
 <g transform="translate(18 18)">
@@ -12,13 +18,13 @@
 <text x="184" y="200" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">Zsh</text>
 <text x="30" y="249" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">Web</text>
 <text x="184" y="249" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">HTML + CSS</text>
-<rect x="30" y="279" width="40" height="17" rx="4" fill="#8c7cff"/>
-<rect x="76" y="279" width="40" height="17" rx="4" fill="#b4a8ff"/>
-<rect x="122" y="279" width="40" height="17" rx="4" fill="#f6afc4"/>
-<rect x="168" y="279" width="40" height="17" rx="4" fill="#f9cf8f"/>
-<rect x="214" y="279" width="40" height="17" rx="4" fill="#9edccc"/>
-<rect x="260" y="279" width="40" height="17" rx="4" fill="#92bdfd"/>
-<rect x="306" y="279" width="40" height="17" rx="4" fill="#e7e6ff"/>
+<rect class="swatch" style="animation-delay:0ms" x="30" y="279" width="40" height="17" rx="4" fill="#8c7cff"/>
+<rect class="swatch" style="animation-delay:80ms" x="76" y="279" width="40" height="17" rx="4" fill="#b4a8ff"/>
+<rect class="swatch" style="animation-delay:160ms" x="122" y="279" width="40" height="17" rx="4" fill="#f6afc4"/>
+<rect class="swatch" style="animation-delay:240ms" x="168" y="279" width="40" height="17" rx="4" fill="#f9cf8f"/>
+<rect class="swatch" style="animation-delay:320ms" x="214" y="279" width="40" height="17" rx="4" fill="#9edccc"/>
+<rect class="swatch" style="animation-delay:400ms" x="260" y="279" width="40" height="17" rx="4" fill="#92bdfd"/>
+<rect class="swatch" style="animation-delay:480ms" x="306" y="279" width="40" height="17" rx="4" fill="#e7e6ff"/>
 </g>
 <g transform="translate(550 18)">
 <rect x="0" y="0" width="514" height="328" rx="20" fill="#0b0a10"/>

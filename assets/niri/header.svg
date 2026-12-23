@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="474" viewBox="0 0 1080 474" font-family="DejaVu Sans, sans-serif">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .cursor { animation: blink 1.3s step-end infinite; }
+  @keyframes blink { 55% { opacity: 0; } }
+  .beat { transform-origin: 440px 29px; animation: meter .72s ease-in-out infinite alternate; }
+  .offbeat { animation-delay: -.64s; }
+  @keyframes meter { from { transform: scaleY(.42); } to { transform: scaleY(1.25); } }
+}
+</style>
 <defs>
 <radialGradient id="glow" cx="94%" cy="100%" r="78%">
 <stop stop-color="#5145a8"/><stop offset=".48" stop-color="#1f1853"/><stop offset="1" stop-color="#050509"/>
@@ -15,7 +24,8 @@
 <rect x="145" y="24" width="10" height="10" rx="5" fill="#77718f"/>
 <rect x="170" y="24" width="10" height="10" rx="5" fill="#494658"/>
 <rect x="409" y="9" width="262" height="40" rx="20" fill="#181720"/>
-<path d="M430 26v7m6-13v18m6-14v10m6-7v4" stroke="#beb5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path class="beat" d="M430 26v7M442 24v10" stroke="#beb5ff" stroke-width="3" stroke-linecap="round"/>
+<path class="beat offbeat" d="M436 20v18M448 27v4" stroke="#beb5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <text x="463" y="36" font-size="19" fill="#beb5ff" >late night loops</text>
 <path d="M640 23v12m7-12v12" stroke="#efecff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <path d="M751 25q13-12 26 0m-21 6q8-7 16 0m-9 6h2M797 22l16 14-8 6V16l8 6-16 14M835 25h5l7-6v20l-7-6h-5zM854 23q6 6 0 12" stroke="#efecff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
@@ -29,11 +39,25 @@
 <text x="60" y="254" font-size="72" fill="#faf8ff" font-weight="bold">niruxxdaboi</text>
 <text x="65" y="306" font-size="28" fill="#d4cfee" >Linux tinkerer &amp; web designer</text>
 <text x="64" y="369" font-size="24" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">~  ❯</text>
-<rect x="142" y="347" width="14" height="28" rx="2" fill="#beb5ff"/>
+<rect class="cursor" x="142" y="347" width="14" height="28" rx="2" fill="#beb5ff"/>
 <svg x="650" y="81" xmlns="http://www.w3.org/2000/svg" width="400" height="370" viewBox="0 0 400 370">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .snooze { animation: breathe 4.8s ease-in-out infinite; transform-origin: 200px 310px; }
+  .dream { animation: drift 4.8s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform: translateY(4px) rotate(-1deg); } }
+  @keyframes drift {
+    0%, 100% { opacity: 0; }
+    10% { transform: translate(-4px, 9px); opacity: 0; }
+    42%, 64% { opacity: 1; }
+    90% { transform: translate(8px, -12px); opacity: 0; }
+  }
+}
+</style>
 <title>One more commit… Tux dozing on the keyboard</title>
 <g stroke="#100f1c" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" fill="#28273c">
   <ellipse cx="198" cy="331" rx="170" ry="14" fill="#100f1c" opacity=".5"/>
+  <g class="snooze">
   <!-- Slouch and cowlick -->
   <path d="M140 273C94 251 73 193 102 123Q116 85 157 68Q130 40 141 35Q153 27 183 58Q172 30 185 31Q197 29 205 59C276 45 314 112 308 176C308 201 355 223 356 276Q355 327 291 324L167 321Z"/>
   <path d="M107 131Q128 86 169 78M179 75l7-1" stroke="#53506a" stroke-width="8" fill="none"/>
@@ -54,6 +78,7 @@
     <path d="M293 146q5-14 14-14" stroke="#ede6ff" stroke-width="5" fill="none"/>
     <path d="M302 162q8 15 15-1" fill="none" stroke-width="4"/>
   </g>
+  </g>
   <path fill="#ffbd59" d="M276 308Q278 275 297 275Q311 271 316 292Q337 321 310 329L270 329Z"/>
   <!-- Keyboard, sleepy flipper and lid -->
   <path fill="#9c95b8" d="M59 306L278 299Q278 331 240 331H75Z"/>
@@ -64,6 +89,6 @@
   <path fill="#473f73" stroke="none" d="M90 291L103 243L140 293L122 286Q112 269 109 286Z"/>
   <path d="M154 303c-15-9-4-20 2-12 6-10 20 0-2 12" fill="#ff9eaa" stroke-width="3"/>
 </g>
-<path d="M303 65l15-5-8 19 16-6m5-43 22-6-14 28 25-7" stroke="#c9beff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path class="dream" d="M303 65l15-5-8 19 16-6m5-43 22-6-14 28 25-7" stroke="#c9beff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg>
 </svg>

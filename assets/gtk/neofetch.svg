@@ -42,7 +42,7 @@
     <text class="mono fade" x="284.0" y="114" fill="#8ff0a4" font-weight="700" style="animation-delay:1.75s" xml:space="preserve" textLength="75.6" lengthAdjust="spacingAndGlyphs">localhost</text>
     <text class="mono fade" x="183.2" y="136" fill="#9a9996" style="animation-delay:1.83s" xml:space="preserve" textLength="176.4" lengthAdjust="spacingAndGlyphs">─────────────────────</text>
     <text class="mono fade" x="183.2" y="158" fill="#99c1f1" font-weight="700" style="animation-delay:1.91s" xml:space="preserve" textLength="16.8" lengthAdjust="spacingAndGlyphs">OS</text>
-    <text class="mono fade" x="200.0" y="158" fill="#ffffff" style="animation-delay:1.91s" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs">: Arch Linux + Windows 11 (dual-boot)</text>
+    <text class="mono fade" x="200.0" y="158" fill="#ffffff" style="animation-delay:1.91s" xml:space="preserve" textLength="100.8" lengthAdjust="spacingAndGlyphs">: Arch Linux</text>
     <text class="mono fade" x="183.2" y="180" fill="#99c1f1" font-weight="700" style="animation-delay:1.99s" xml:space="preserve" textLength="42.0" lengthAdjust="spacingAndGlyphs">Shell</text>
     <text class="mono fade" x="225.2" y="180" fill="#ffffff" style="animation-delay:1.99s" xml:space="preserve" textLength="42.0" lengthAdjust="spacingAndGlyphs">: zsh</text>
     <text class="mono fade" x="183.2" y="202" fill="#99c1f1" font-weight="700" style="animation-delay:2.07s" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">Customization</text>
