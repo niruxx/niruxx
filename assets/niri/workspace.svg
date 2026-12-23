@@ -1,29 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="372" viewBox="0 0 1080 372" font-family="DejaVu Sans, sans-serif" font-weight="bold" fill="#160e20">
-<rect x="0" y="0" width="1080" height="372" rx="34" fill="#1b1027"/>
-<rect x="12" y="12" width="600" height="348" rx="26" fill="#d1a6ff"/>
-<rect x="17" y="17" width="590" height="338" rx="22" fill="#271533"/>
-<rect x="626" y="12" width="442" height="348" rx="26" fill="#c6fae6"/>
-<text x="42" y="62" font-size="32" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">>_ System</text>
-<text x="654" y="62" font-size="32" fill="#160e20">What I do</text>
-<path d="M462 48h20m22-10h19v19h-19z m43 0l19 19m0-19l-19 19" stroke="#fffaff" stroke-width="4" fill="none" stroke-linecap="round"/>
-<path d="M920 48h20m22-10h19v19h-19z m43 0l19 19m0-19l-19 19" stroke="#160e20" stroke-width="4" fill="none" stroke-linecap="round"/>
-<path d="M18 83H606M626 83H1068" stroke="#986db4" stroke-width="2"/>
-<text x="44" y="134" font-size="30" fill="#a0f6cf" font-family="DejaVu Sans Mono, monospace">$ fastfetch</text>
-<path transform="translate(46 166) scale(1)" fill="#cf9fff" d="M80 0L59 46L79 64L55 54L0 160L58 132C60 82 100 82 102 132L160 160L113 74L96 61L110 68Z"/>
-<text x="244" y="186" font-size="29" fill="#dbbaff" font-family="DejaVu Sans Mono, monospace">OS</text>
-<text x="370" y="186" font-size="29" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">Arch Linux</text>
-<text x="244" y="231" font-size="29" fill="#dbbaff" font-family="DejaVu Sans Mono, monospace">Boot</text>
-<text x="370" y="231" font-size="29" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">Windows 11</text>
-<text x="244" y="276" font-size="29" fill="#dbbaff" font-family="DejaVu Sans Mono, monospace">Shell</text>
-<text x="370" y="276" font-size="29" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">Zsh</text>
-<text x="244" y="321" font-size="29" fill="#dbbaff" font-family="DejaVu Sans Mono, monospace">Code</text>
-<text x="370" y="321" font-size="29" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">HTML + CSS</text>
-<rect x="648" y="107" width="64" height="64" rx="21" fill="#c59aff"/>
-<text x="727" y="149" font-size="28" fill="#160e20">Bash scripting</text>
-<rect x="648" y="189" width="64" height="64" rx="32" fill="#ffe282"/>
-<text x="727" y="231" font-size="28" fill="#160e20">UI design</text>
-<rect x="648" y="271" width="64" height="64" rx="17" fill="#ff92ab"/>
-<text x="727" y="313" font-size="28" fill="#160e20">Web development</text>
-<path d="M666 127l12 12-12 12m15 0h13M670 292l-11 11 11 11m20-22 11 11-11 11m-5-27-10 32" stroke="#160e20" fill="none" stroke-width="5" stroke-linecap="round"/>
-<path d="M672 225Q693 195 699 202Q705 208 680 232ZM662 239Q666 238 667 232Q670 224 677 232Q682 244 662 239Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="364" viewBox="0 0 1080 364" font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1080" height="364" rx="22" fill="#0b0a10"/>
+<rect x="14" y="14" width="522" height="336" rx="23" fill="#8c7cff"/>
+<g transform="translate(18 18)">
+<rect x="0" y="0" width="514" height="328" rx="20" fill="#13121b"/>
+<text x="28" y="50" font-size="23" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">~  ❯  fastfetch</text>
+<text x="30" y="102" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">OS</text>
+<text x="184" y="102" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">Arch Linux</text>
+<text x="30" y="151" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">Boot</text>
+<text x="184" y="151" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">Windows 11</text>
+<text x="30" y="200" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">Shell</text>
+<text x="184" y="200" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">Zsh</text>
+<text x="30" y="249" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">Web</text>
+<text x="184" y="249" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">HTML + CSS</text>
+<rect x="30" y="279" width="40" height="17" rx="4" fill="#8c7cff"/>
+<rect x="76" y="279" width="40" height="17" rx="4" fill="#b4a8ff"/>
+<rect x="122" y="279" width="40" height="17" rx="4" fill="#f6afc4"/>
+<rect x="168" y="279" width="40" height="17" rx="4" fill="#f9cf8f"/>
+<rect x="214" y="279" width="40" height="17" rx="4" fill="#9edccc"/>
+<rect x="260" y="279" width="40" height="17" rx="4" fill="#92bdfd"/>
+<rect x="306" y="279" width="40" height="17" rx="4" fill="#e7e6ff"/>
+</g>
+<g transform="translate(550 18)">
+<rect x="0" y="0" width="514" height="328" rx="20" fill="#0b0a10"/>
+<rect x="10" y="9" width="494" height="75" rx="15" fill="#181720"/>
+<rect x="24" y="22" width="48" height="48" rx="24" fill="#373258"/>
+<text x="39" y="54" font-size="26" fill="#beb5ff" font-weight="bold">n</text>
+<text x="88" y="43" font-size="24" fill="#fafaff" font-weight="bold">niruxxdaboi</text>
+<text x="89" y="68" font-size="18" fill="#c9c5df" >niri  ·  Flamenco Shell</text>
+<path d="M410 42v-5a7 7 0 0 1 14 0v5m-17 0h20v16h-20z" stroke="#efecff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M465 31v13m-7-9a13 13 0 1 0 14 0" stroke="#ff9589" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="10" y="94" width="243" height="108" rx="16" fill="#332e55"/>
+<rect x="24" y="109" width="44" height="44" rx="12" fill="#8c7cff"/>
+<g transform="translate(24 109)"><path d="M11 15l9 8-9 8m12 0h10" stroke="#0b0a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g><text x="82" y="140" font-size="24" fill="#fafaff" font-weight="bold">Scripts</text>
+<text x="28" y="181" font-size="21" fill="#d7d3ef" >Bash · Zsh</text>
+<path d="M221 126l6 6-6 6" stroke="#ddd9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="261" y="94" width="243" height="108" rx="16" fill="#1b1a24"/>
+<rect x="275" y="109" width="44" height="44" rx="12" fill="#353143"/>
+<g transform="translate(275 109)"><path d="M12 10h20v24H12zM12 17h20m-12 0v17" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g><text x="333" y="140" font-size="24" fill="#fafaff" font-weight="bold">Design</text>
+<text x="279" y="181" font-size="21" fill="#d7d3ef" >UI · UX</text>
+<path d="M472 126l6 6-6 6" stroke="#ddd9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="10" y="211" width="243" height="108" rx="16" fill="#332e55"/>
+<rect x="24" y="226" width="44" height="44" rx="12" fill="#8c7cff"/>
+<g transform="translate(24 226)"><path d="M16 14l-8 8 8 8m12-16 8 8-8 8M25 10l-6 24" stroke="#0b0a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g><text x="82" y="257" font-size="24" fill="#fafaff" font-weight="bold">Web</text>
+<text x="28" y="298" font-size="21" fill="#d7d3ef" >HTML · CSS</text>
+<path d="M221 243l6 6-6 6" stroke="#ddd9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="261" y="211" width="243" height="108" rx="16" fill="#332e55"/>
+<rect x="275" y="226" width="44" height="44" rx="12" fill="#8c7cff"/>
+<g transform="translate(275 226)"><path d="M12 28v-9a10 10 0 0 1 20 0v9M12 23h5v9h-5zM32 23h-5v9h5z" stroke="#0b0a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g><text x="333" y="257" font-size="24" fill="#fafaff" font-weight="bold">Audio</text>
+<text x="279" y="298" font-size="21" fill="#d7d3ef" >Late night loops</text>
+<path d="M472 243l6 6-6 6" stroke="#ddd9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
 </svg>
