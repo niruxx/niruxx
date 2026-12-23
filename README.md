@@ -6,11 +6,11 @@
   <img height="34" src="https://komarev.com/ghpvc/?username=niruxx&amp;color=373258&amp;style=for-the-badge&amp;label=VIEWS" alt="Profile views" />
 </p>
 
-I build [Flamenco Shell](https://github.com/niruxx/Flamenco), a desktop shell for niri and Hyprland. I dual-boot **Arch Linux** and **Windows 11**. When I catch myself typing the same command over and over, I turn it into a Bash script or a Zsh alias. I also build personal websites and spend far too much time trying out terminal themes.
+I build [Flamenco Shell](https://github.com/niruxx/Flamenco), a desktop for Biri that also supports Niri and Hyprland.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/niri/stacked.svg" />
-  <img width="100%" src="assets/niri/workspace.svg" alt="System — Arch Linux, Windows 11, Zsh, HTML and CSS. Flamenco control center — Bash scripting, UI design and web development." />
+  <img width="100%" src="assets/niri/workspace.svg" alt="System — Arch Linux, niri, Zsh, HTML and CSS. Flamenco control center — Bash scripting, UI design and web development." />
 </picture>
 
 ### ~/github · Activity
@@ -31,7 +31,7 @@ I build [Flamenco Shell](https://github.com/niruxx/Flamenco), a desktop shell fo
 <summary>Software I use and explore</summary>
 
 - **Linux distributions** · Arch Linux, Ubuntu, Debian, Fedora, Linux Mint and Kali Linux
-- **Other operating systems** · Windows and macOS
+- **Other operating system** · macOS
 - **Shells and markup** · Bash, Zsh, HTML, CSS and Markdown
 
 </details>

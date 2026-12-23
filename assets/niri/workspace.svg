@@ -6,8 +6,8 @@
 <text x="28" y="50" font-size="23" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">~  ❯  fastfetch</text>
 <text x="30" y="102" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">OS</text>
 <text x="184" y="102" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">Arch Linux</text>
-<text x="30" y="151" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">Boot</text>
-<text x="184" y="151" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">Windows 11</text>
+<text x="30" y="151" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">WM</text>
+<text x="184" y="151" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">niri</text>
 <text x="30" y="200" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">Shell</text>
 <text x="184" y="200" font-size="26" fill="#f4f2ff" font-family="DejaVu Sans Mono, monospace">Zsh</text>
 <text x="30" y="249" font-size="26" fill="#beb5ff" font-family="DejaVu Sans Mono, monospace">Web</text>
