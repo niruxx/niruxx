@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="510" viewBox="0 0 1080 510" font-family="DejaVu Sans, sans-serif" font-weight="bold" fill="#160e20">
+<rect x="0" y="0" width="1080" height="510" rx="36" fill="#1b1027"/>
+<rect x="18" y="16" width="12" height="98" rx="6" fill="#c799ff"/>
+<rect x="18" y="126" width="12" height="12" rx="6" fill="#715889"/>
+<rect x="18" y="150" width="12" height="12" rx="6" fill="#715889"/>
+<path transform="translate(65 17) scale(0.22)" fill="#d4b2ff" d="M80 0L59 46L79 64L55 54L0 160L58 132C60 82 100 82 102 132L160 160L113 74L96 61L110 68Z"/>
+<rect x="129" y="13" width="70" height="43" rx="22" fill="#d4b2ff"/>
+<text x="147" y="44" font-size="26" fill="#160e20">01</text>
+<text x="224" y="44" font-size="26" fill="#fffaff">02   03</text>
+
+<path d="M842 27q20-17 40 0m-33 8q13-11 26 0m-17 8h7M909 29h6l9-8v26l-9-8h-6zM934 25q9 9 0 18" stroke="#fffaff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="962" y="22" width="62" height="25" rx="6" fill="#fffaff"/>
+<rect x="1026" y="29" width="5" height="11" rx="2" fill="#fffaff"/>
+<rect x="966" y="26" width="54" height="17" rx="3" fill="#271635"/>
+<rect x="969" y="29" width="43" height="11" rx="1" fill="#befbe1"/>
+
+<clipPath id="tile"><rect x="48" y="69" width="1016" height="425" rx="30"/></clipPath>
+<g clip-path="url(#tile)">
+<rect x="48" y="69" width="1016" height="425" fill="#e4ceff"/>
+<path fill="#ffe47d" d="M649 405Q543 308 671 260Q593 150 739 167Q750 29 840 123Q935 31 951 173Q1084 153 1028 272Q1157 348 999 429Z"/>
+<circle cx="75" cy="523" r="101" fill="#ff859e"/>
+<circle cx="218" cy="567" r="122" fill="#ffadbd"/>
+<circle cx="546" cy="580" r="164" fill="#a0f6cf"/>
+<text x="89" y="177" font-size="34" fill="#160e20" font-family="DejaVu Sans Mono, monospace">hello, world!</text>
+
+<text x="85" y="279" font-size="81" letter-spacing="-4" stroke="#160e20" stroke-width="3" stroke-linejoin="round">niruxxdaboi</text>
+<text x="90" y="342" font-size="29" fill="#160e20">Linux tinkerer &amp; web designer</text>
+<svg x="586" y="78" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" width="480" height="420">
+<title>Tux in violet headphones at an Arch Linux laptop</title>
+<g fill="#160e20" stroke="#160e20" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <path id="spark" d="M0-20Q2-2 16 0Q2 3 0 20Q-3 3-16 0Q-2-2 0-20Z"/>
+    <g id="ear">
+      <rect x="-36" y="-47" width="68" height="94" rx="32" fill="#9560da"/>
+      <rect x="-15" y="-47" width="58" height="94" rx="29" fill="#c599ff"/>
+      <path d="M-4-22Q-1-37 13-37" stroke="#eedaff" fill="none"/>
+    </g>
+  </defs>
+  <ellipse cx="235" cy="384" rx="213" ry="12"/>
+  <!-- Flippers and white bib -->
+  <path d="M138 191C125 68 317 29 343 164C351 234 420 241 431 324Q450 396 329 379H115Q48 329 138 191Z"/>
+  <path fill="#fffaff" d="M123 361Q113 239 203 183Q317 185 341 367Z"/>
+  <path d="M385 306C350 244 271 271 277 328Q282 359 323 340" stroke="#fffaff"/>
+  <path fill="#ffbf17" d="M318 362Q347 297 374 325L419 361Q448 408 344 403Q292 402 318 362Z"/>
+  <!-- Headset -->
+  <path fill="none" stroke-width="31" d="M108 164C101 7 337-17 353 146"/>
+  <path fill="none" stroke="#bd92ff" stroke-width="21" d="M108 164C101 7 337-17 353 146"/>
+  <use href="#ear" transform="translate(117 166) scale(-.88 .96) rotate(-8)"/>
+  <ellipse cx="224" cy="158" rx="103" ry="104"/>
+  <use href="#ear" transform="translate(337 154) rotate(-10)"/>
+  <g fill="#fffaff" stroke="none">
+    <ellipse cx="172" cy="158" rx="25" ry="42"/>
+    <ellipse cx="239" cy="151" rx="31" ry="46"/>
+    <ellipse cx="209" cy="246" rx="59" ry="34"/>
+  </g>
+  <ellipse cx="178" cy="170" rx="9" ry="18"/>
+  <ellipse cx="230" cy="163" rx="11" ry="21"/>
+  <path fill="#ffc324" d="M149 201Q192 163 237 199Q250 207 236 218Q198 255 155 222Q136 210 149 201Z"/>
+  <path fill="none" d="M156 209Q187 229 229 207"/>
+  <!-- Laptop and stickers -->
+  <path fill="#9968d6" d="M163 365L330 349Q323 383 293 384H187Z"/>
+  <path fill="#d4b4ff" d="M17 246Q13 229 32 229L220 224Q238 224 243 242L283 384H72Q56 384 53 369Z"/>
+  <path fill="#218ed9" stroke="none" d="M111 316L144 249L177 316L154 304Q144 279 135 304Z"/>
+  <use href="#spark" transform="translate(62 267) scale(.78)" fill="#ffe578"/>
+  <g transform="translate(203 301) skewX(13)">
+    <rect x="-20" y="-18" width="40" height="36" rx="8"/>
+    <path stroke="#fff" stroke-width="3" fill="none" d="M-11-7L-4 0L-11 7M1 7H11"/>
+  </g>
+  <g transform="translate(99 344)" stroke-width="3">
+    <path fill="#ff859f" d="M-9-13C-7-29 10-28 11-13C29-15 28 4 15 6C22 22 4 26 0 15C-9 29-23 17-15 6C-31 2-24-16-9-13Z"/>
+    <circle r="7" fill="#ffe578"/>
+  </g>
+  <path fill="#ffda8a" stroke-width="3" d="M161 345L162 331L173 338H188L198 330Q211 362 182 362Q158 362 161 345Z"/>
+  <path d="M173 349h0M190 349h0"/>
+  <use href="#spark" transform="translate(62 112)"/>
+  <use href="#spark" transform="translate(408 211) scale(.8)"/>
+</g>
+</svg>
+
+<circle cx="1090" cy="535" r="162" fill="#ff859e"/>
+<circle cx="1090" cy="535" r="119" fill="#a0f6cf"/>
+</g>
+</svg>

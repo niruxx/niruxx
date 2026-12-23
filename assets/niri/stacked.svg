@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="624" height="870" viewBox="0 0 624 870" font-family="DejaVu Sans, sans-serif" font-weight="bold" fill="#160e20">
+<defs><g id="panels"><rect x="0" y="0" width="1080" height="372" rx="34" fill="#1b1027"/>
+<rect x="12" y="12" width="600" height="348" rx="26" fill="#d1a6ff"/>
+<rect x="17" y="17" width="590" height="338" rx="22" fill="#271533"/>
+<rect x="626" y="12" width="442" height="348" rx="26" fill="#c6fae6"/>
+<text x="42" y="62" font-size="32" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">>_ System</text>
+<text x="654" y="62" font-size="32" fill="#160e20">What I do</text>
+<path d="M462 48h20m22-10h19v19h-19z m43 0l19 19m0-19l-19 19" stroke="#fffaff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M920 48h20m22-10h19v19h-19z m43 0l19 19m0-19l-19 19" stroke="#160e20" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M18 83H606M626 83H1068" stroke="#986db4" stroke-width="2"/>
+<text x="44" y="134" font-size="30" fill="#a0f6cf" font-family="DejaVu Sans Mono, monospace">$ fastfetch</text>
+<path transform="translate(46 166) scale(1)" fill="#cf9fff" d="M80 0L59 46L79 64L55 54L0 160L58 132C60 82 100 82 102 132L160 160L113 74L96 61L110 68Z"/>
+<text x="244" y="186" font-size="29" fill="#dbbaff" font-family="DejaVu Sans Mono, monospace">OS</text>
+<text x="370" y="186" font-size="29" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">Arch Linux</text>
+<text x="244" y="231" font-size="29" fill="#dbbaff" font-family="DejaVu Sans Mono, monospace">Boot</text>
+<text x="370" y="231" font-size="29" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">Windows 11</text>
+<text x="244" y="276" font-size="29" fill="#dbbaff" font-family="DejaVu Sans Mono, monospace">Shell</text>
+<text x="370" y="276" font-size="29" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">Zsh</text>
+<text x="244" y="321" font-size="29" fill="#dbbaff" font-family="DejaVu Sans Mono, monospace">Code</text>
+<text x="370" y="321" font-size="29" fill="#fffaff" font-family="DejaVu Sans Mono, monospace">HTML + CSS</text>
+<rect x="648" y="107" width="64" height="64" rx="21" fill="#c59aff"/>
+<text x="727" y="149" font-size="28" fill="#160e20">Bash scripting</text>
+<rect x="648" y="189" width="64" height="64" rx="32" fill="#ffe282"/>
+<text x="727" y="231" font-size="28" fill="#160e20">UI design</text>
+<rect x="648" y="271" width="64" height="64" rx="17" fill="#ff92ab"/>
+<text x="727" y="313" font-size="28" fill="#160e20">Web development</text>
+<path d="M666 127l12 12-12 12m15 0h13M670 292l-11 11 11 11m20-22 11 11-11 11m-5-27-10 32" stroke="#160e20" fill="none" stroke-width="5" stroke-linecap="round"/>
+<path d="M672 225Q693 195 699 202Q705 208 680 232ZM662 239Q666 238 667 232Q670 224 677 232Q682 244 662 239Z"/></g></defs>
+<svg width="624" height="372" viewBox="0 0 624 372" overflow="hidden"><use href="#panels"/></svg>
+<svg y="372" width="624" height="498" viewBox="614 0 466 372" overflow="hidden"><use href="#panels"/></svg></svg>

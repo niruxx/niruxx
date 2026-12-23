@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="86" viewBox="0 0 1080 86" font-family="DejaVu Sans, sans-serif" font-weight="bold" fill="#160e20">
+<rect x="0" y="0" width="1080" height="86" rx="29" fill="#ffadc2"/>
+<path d="M32 26h18l7 7h23v30H32Z" stroke="#160e20" stroke-linejoin="round" stroke-width="5" fill="none"/><text x="99" y="54" font-size="30" fill="#160e20">Theme screenshots</text>
+<rect x="449" y="25" width="388" height="36" rx="18" fill="#160e20"/>
+<rect x="453" y="29" width="380" height="28" rx="14" fill="#ffe2ed"/>
+<rect x="453" y="29" width="360" height="28" rx="14" fill="#4d2c61"/>
+<text x="860" y="54" font-size="29" fill="#160e20">14.2 / 15 GB</text>
+
+</svg>
