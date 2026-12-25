@@ -8,7 +8,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/plasma/stacked.svg" />
-  <img width="100%" src="assets/plasma/workspace.svg" alt="Konsole running fastfetch — Arch Linux, KDE Plasma 6, KWin, Zsh, HTML and CSS. Kickoff launcher — Bash and Zsh scripts, UI and UX design, audio and web development." />
+  <img width="100%" src="assets/plasma/workspace.svg" alt="Konsole running fastfetch — Arch Linux, KDE Plasma 6, KWin, Zsh, HTML and CSS. Plasma widgets — late night loops playing in Elisa, and favorites for Bash and Zsh scripts, UI and UX design, web development and audio." />
 </picture>
 
 ### ~/github · Activity
@@ -23,8 +23,8 @@
 
 ### Software I use and explore
 
-<img src="assets/plasma/distros.svg" alt="Arch Linux, Debian and Fedora" />
+<img width="100%" src="assets/plasma/distros.svg" alt="Arch Linux, Debian and Fedora" />
 
 **Shells and markup** · Bash, Zsh, HTML, CSS and Markdown
 
-<img width="100%" src="assets/plasma/storage.svg" alt="My theme screenshots have taken over the Pictures folder. 14.2 GB used out of 15 GB." />
+<img width="100%" src="assets/plasma/storage.svg" alt="A Dolphin window full of desktop theme screenshots, which have taken over the Pictures folder. 14.2 GB used out of 15 GB." />

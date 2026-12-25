@@ -1,51 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="370" viewBox="0 0 400 370">
+<title>Tux, asleep on a warm laptop</title>
 <style>
 @media (prefers-reduced-motion: no-preference) {
-  .snooze { animation: breathe 4.8s ease-in-out infinite; transform-origin: 200px 310px; }
-  .dream { animation: drift 4.8s ease-in-out infinite; }
-  @keyframes breathe { 50% { transform: translateY(4px) rotate(-1deg); } }
-  @keyframes drift {
-    0%, 100% { opacity: 0; }
-    10% { transform: translate(-4px, 9px); opacity: 0; }
-    42%, 64% { opacity: 1; }
-    90% { transform: translate(8px, -12px); opacity: 0; }
+  .tux-head { transform-origin: 200px 236px; animation: tux-nod 5s ease-in-out infinite; }
+  .tux-body { transform-origin: 200px 344px; animation: tux-breathe 5s ease-in-out infinite; }
+  .tux-glow { animation: tux-pulse 2.5s ease-in-out infinite alternate; }
+  .tux-z { animation: tux-drift 4.5s ease-in-out infinite backwards; }
+  @keyframes tux-nod { 50% { transform: translateY(5px) rotate(1.6deg); } }
+  @keyframes tux-breathe { 50% { transform: scale(1.012, .985); } }
+  @keyframes tux-pulse { from { opacity: .35; } }
+  @keyframes tux-drift {
+    0% { opacity: 0; transform: translate(-10px, 14px); }
+    35%, 65% { opacity: 1; }
+    100% { opacity: 0; transform: translate(8px, -14px); }
   }
 }
 </style>
-<title>One more commit… Tux dozing on the keyboard</title>
-<g stroke="#100f1c" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" fill="#2a2e33">
-  <ellipse cx="198" cy="331" rx="170" ry="14" fill="#100f1c" opacity=".5"/>
-  <g class="snooze">
-  <!-- Slouch and cowlick -->
-  <path d="M140 273C94 251 73 193 102 123Q116 85 157 68Q130 40 141 35Q153 27 183 58Q172 30 185 31Q197 29 205 59C276 45 314 112 308 176C308 201 355 223 356 276Q355 327 291 324L167 321Z"/>
-  <path d="M107 131Q128 86 169 78M179 75l7-1" stroke="#5a626a" stroke-width="8" fill="none"/>
-  <!-- Cream face, tilted forward -->
-  <path fill="#fff4df" stroke="none" d="M108 184C98 133 152 92 182 147C210 86 282 105 281 177Q279 205 260 226Q320 298 270 317L166 313Q128 282 144 231Q113 222 108 184Z"/>
-  <g transform="rotate(-9 186 182)">
-    <path d="M129 176q9 12 25 3m57-1q13 11 29-3" fill="none"/>
-    <path d="M169 195Q181 184 198 195Q185 215 169 195Z" fill="#ffb64b" stroke-width="4"/>
-    <path d="M128 195l11 1m93-2h13" stroke="#f69e92" stroke-width="11"/>
-  </g>
-  <!-- One headphone slipping off -->
-  <path d="M88 183C45 45 255-16 303 125" fill="none" stroke-width="22"/>
-  <path d="M88 183C45 45 255-16 303 125" fill="none" stroke="#3daee9" stroke-width="11"/>
-  <path fill="#1d7fb8" d="M97 163Q62 161 67 202Q72 239 108 223Z"/>
-  <g transform="rotate(-14 297 158)">
-    <rect x="268" y="118" width="66" height="87" rx="31" fill="#1b6fa3"/>
-    <ellipse cx="309" cy="161" rx="29" ry="41" fill="#5fc3f5"/>
-    <path d="M293 146q5-14 14-14" stroke="#e3f5ff" stroke-width="5" fill="none"/>
-    <path d="M302 162q8 15 15-1" fill="none" stroke-width="4"/>
-  </g>
-  </g>
-  <path fill="#ffbd59" d="M276 308Q278 275 297 275Q311 271 316 292Q337 321 310 329L270 329Z"/>
-  <!-- Keyboard, sleepy flipper and lid -->
-  <path fill="#8f9ba6" d="M59 306L278 299Q278 331 240 331H75Z"/>
-  <path d="M298 218C282 224 208 248 220 281Q238 314 309 250"/>
-  <path stroke="#4d5a66" d="M242 284q20-1 38-16"/>
-  <path fill="#bdc7cf" d="M16 219Q10 205 27 204L168 211Q180 211 184 225L218 331L69 332Q56 332 52 318Z"/>
-  <path d="M27 216L140 221" stroke="#f3f7fa" stroke-width="4"/>
-  <path fill="#1793d1" stroke="none" d="M90 291L103 243L140 293L122 286Q112 269 109 286Z"/>
-  <path d="M154 303c-15-9-4-20 2-12 6-10 20 0-2 12" fill="#ff9eaa" stroke-width="3"/>
+<defs>
+  <linearGradient id="tuxCoat" x2="0" y2="1"><stop stop-color="#4c566e"/><stop offset=".55" stop-color="#2c3242"/><stop offset="1" stop-color="#1d212c"/></linearGradient>
+  <linearGradient id="tuxFace" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#ffe9cf"/></linearGradient>
+  <linearGradient id="tuxBeak" x2="0" y2="1"><stop stop-color="#ffd166"/><stop offset="1" stop-color="#f79a2e"/></linearGradient>
+  <linearGradient id="tuxPhones" x2="0" y2="1"><stop stop-color="#7fd4ff"/><stop offset="1" stop-color="#2488cc"/></linearGradient>
+  <linearGradient id="tuxLid" x2=".4" y2="1"><stop stop-color="#f3f7fb"/><stop offset="1" stop-color="#aab7c6"/></linearGradient>
+  <radialGradient id="tuxGlow"><stop stop-color="#3daee9" stop-opacity=".55"/><stop offset="1" stop-color="#3daee9" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="200" cy="345" rx="158" ry="12" fill="#080b16" opacity=".45"/>
+<g class="tux-body">
+  <path d="M90 262C90 190 134 158 200 158S310 190 310 262C310 322 276 344 200 344S90 322 90 262Z" fill="url(#tuxCoat)"/>
+  <ellipse cx="200" cy="270" rx="78" ry="70" fill="url(#tuxFace)"/>
 </g>
-<path class="dream" d="M303 65l15-5-8 19 16-6m5-43 22-6-14 28 25-7" stroke="#cfeeff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g fill="url(#tuxBeak)">
+  <path d="M64 336C64 320 80 312 98 312S130 322 130 336C130 345 122 347 97 347S64 345 64 336Z"/>
+  <path d="M336 336C336 320 320 312 302 312S270 322 270 336C270 345 278 347 303 347S336 345 336 336Z"/>
+</g>
+<path d="M80 336v7M93 337v8M320 336v7M307 337v8" stroke="#d9771c" stroke-width="3" stroke-linecap="round"/>
+<g class="tux-head">
+  <path d="M190 50C178 32 182 20 190 14C191 24 196 28 201 30C201 20 208 12 219 12C213 22 215 34 212 50Z" fill="#4c566e"/>
+  <path d="M92 146C92 78 138 44 200 44S308 78 308 146C308 206 264 240 200 240S92 206 92 146Z" fill="url(#tuxCoat)"/>
+  <path d="M200 116C186 86 118 84 113 148C110 200 150 229 200 229S290 200 287 148C282 84 214 86 200 116Z" fill="url(#tuxFace)"/>
+  <path d="M126 92Q148 68 180 63" fill="none" stroke="#8e9bb8" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <g fill="none" stroke="#262b38" stroke-width="5.5" stroke-linecap="round">
+    <path d="M141 157Q156 172 171 157M229 157Q244 172 259 157"/>
+  </g>
+  <ellipse cx="137" cy="184" rx="15" ry="8.5" fill="#ff9d9d" opacity=".6"/>
+  <ellipse cx="263" cy="184" rx="15" ry="8.5" fill="#ff9d9d" opacity=".6"/>
+  <path d="M181 178C186 168 193 165 200 165S214 168 219 178C221 182 209 194 200 194S179 182 181 178Z" fill="url(#tuxBeak)"/>
+  <path d="M183 179Q192 184 200 181Q208 184 217 179" fill="none" stroke="#cf6d17" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M192 171Q196 168.500 201 168.500" fill="none" stroke="#fff3cd" stroke-width="3" stroke-linecap="round"/>
+  <path d="M88 140C86 4 314 4 312 140" fill="none" stroke="#1b5f94" stroke-width="17" stroke-linecap="round"/>
+  <path d="M88 140C86 4 314 4 312 140" fill="none" stroke="url(#tuxPhones)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M118 66Q148 37 200 35" fill="none" stroke="#d8f2ff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <rect x="88" y="116" width="19" height="74" rx="9.500" fill="#1a1f2b"/>
+  <rect x="293" y="116" width="19" height="74" rx="9.500" fill="#1a1f2b"/>
+  <rect x="64" y="112" width="33" height="82" rx="16" fill="url(#tuxPhones)"/>
+  <rect x="303" y="112" width="33" height="82" rx="16" fill="url(#tuxPhones)"/>
+  <path d="M73 130v28M327 130v28" stroke="#d8f2ff" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+  <g class="tux-glow" fill="#eafaff"><circle cx="80" cy="177" r="3.500"/><circle cx="320" cy="177" r="3.500"/></g>
+</g>
+<rect x="76" y="329" width="248" height="13" rx="6.500" fill="#77869a"/>
+<path d="M114 234H286Q297 234 298 245L306 324Q307 333 298 333H102Q93 333 94 324L102 245Q103 234 114 234Z" fill="url(#tuxLid)"/>
+<path d="M116 237.500H284" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle class="tux-glow" cx="200" cy="286" r="46" fill="url(#tuxGlow)"/>
+<path transform="translate(177 260) scale(1.920)" fill="#1793d1" d="M11.39.605C10.376 3.092 9.764 4.720 8.635 7.132c.693.734 1.543 1.589 2.923 2.554-1.484-.61-2.496-1.224-3.252-1.860C6.860 10.842 4.596 15.138 0 23.395c3.612-2.085 6.412-3.370 9.021-3.862a6.610 6.610 0 01-.171-1.547l.003-.115c.058-2.315 1.261-4.095 2.687-3.973 1.426.120 2.534 2.096 2.478 4.409a6.520 6.520 0 01-.146 1.243c2.580.505 5.352 1.787 8.914 3.844-.702-1.293-1.330-2.459-1.929-3.570-.943-.730-1.926-1.682-3.933-2.713 1.380.359 2.367.772 3.137 1.234-6.090-11.334-6.582-12.840-8.670-17.740z"/>
+<path d="M267 319C252 309 259 297 267 304C275 297 282 309 267 319Z" fill="#ff7d95"/>
+<g fill="#30374a">
+  <path d="M108 206C84 214 80 270 121 272C142 272 147 253 134 246C123 240 126 226 122 214C120 207 114 204 108 206Z"/>
+  <path d="M292 206C316 214 320 270 279 272C258 272 253 253 266 246C277 240 274 226 278 214C280 207 286 204 292 206Z"/>
+</g>
+<path d="M98 238Q100 254 115 260M302 238Q300 254 285 260" fill="none" stroke="#8e9bb8" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+<g fill="none" stroke="#eaf7ff" stroke-linecap="round" stroke-linejoin="round">
+  <path class="tux-z" d="M322 88h11l-11 13h11" stroke-width="4"/>
+  <path class="tux-z" style="animation-delay:.5s" d="M343 56h16l-16 19h16" stroke-width="5"/>
+  <path class="tux-z" style="animation-delay:1s" d="M366 14h22l-22 26h22" stroke-width="6"/>
+</g>
 </svg>
