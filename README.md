@@ -15,11 +15,10 @@
 
 <a href="https://github.com/niruxx?tab=overview"><img width="100%" src="https://ghchart.rshah.org/1d99f3/niruxx" alt="My GitHub contributions over the past year" /></a>
 
-<p align="center">
-  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=niruxx&amp;show_icons=true&amp;hide_border=true&amp;border_radius=20&amp;bg_color=202326&amp;title_color=3DAEE9&amp;icon_color=3DAEE9&amp;text_color=FCFCFC" alt="GitHub stats" />
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niruxx&amp;layout=compact&amp;hide_border=true&amp;border_radius=20&amp;bg_color=202326&amp;title_color=3DAEE9&amp;text_color=FCFCFC" alt="Most used languages" />
-  <img width="75%" src="https://streak-stats.demolab.com?user=niruxx&amp;hide_border=true&amp;border_radius=20&amp;background=202326&amp;ring=3DAEE9&amp;fire=F67400&amp;currStreakLabel=3DAEE9&amp;sideLabels=FCFCFC&amp;currStreakNum=FCFCFC&amp;sideNums=FCFCFC&amp;dates=3DAEE9&amp;stroke=31363B" alt="GitHub streak" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/plasma/stats-stacked.svg" />
+  <img width="100%" src="assets/plasma/stats.svg" alt="My GitHub stats in a Plasma System Monitor window: total contributions, current streak, longest streak, activity and most used languages. Updated daily." />
+</picture>
 
 ### Software I use and explore
 

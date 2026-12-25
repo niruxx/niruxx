@@ -1,0 +1,26 @@
+name: Refresh GitHub stats
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 assets/plasma/stats.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the numbers changed
+        run: |
+          git add assets/plasma/stats.svg assets/plasma/stats-stacked.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub stats"
+          git push
