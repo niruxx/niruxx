@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="96" viewBox="0 0 1080 96" font-family="'Noto Sans','Inter','Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif">
+<title>Theme screenshots: 14.2 of 15 GB used</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .usage { transform-origin: 426px 0; animation: fill 1.3s cubic-bezier(.3,.8,.3,1) .2s backwards; }
+  @keyframes fill { from { transform: scaleX(0); } }
+}
+</style>
+<defs></defs>
+<rect x="0.5" y="0.5" width="1079" height="95" rx="12" fill="#202326" stroke="#4b5055"/><g transform="translate(24 22) scale(1.182)"><path d="M3 9q0-4 4-4h10l5 5h15q4 0 4 4v22H3z" fill="#1d7fb8"/><rect x="3" y="15" width="38" height="24" rx="4" fill="#3daee9"/><path d="M16 32h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g><text x="96" y="57" font-size="26" fill="#fcfcfc" font-weight="bold">Theme screenshots</text><rect x="426" y="41" width="358" height="14" rx="7" fill="#141618" stroke="#4b5055"/><rect x="426" y="41" width="339" height="14" rx="7" fill="#f67400" class="usage"/><text x="808" y="57" font-size="23" fill="#d5dade" >14.2 / 15 GB  ·  95%</text>
+</svg>

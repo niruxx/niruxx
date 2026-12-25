@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="370" viewBox="0 0 400 370">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .snooze { animation: breathe 4.8s ease-in-out infinite; transform-origin: 200px 310px; }
+  .dream { animation: drift 4.8s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform: translateY(4px) rotate(-1deg); } }
+  @keyframes drift {
+    0%, 100% { opacity: 0; }
+    10% { transform: translate(-4px, 9px); opacity: 0; }
+    42%, 64% { opacity: 1; }
+    90% { transform: translate(8px, -12px); opacity: 0; }
+  }
+}
+</style>
+<title>One more commit… Tux dozing on the keyboard</title>
+<g stroke="#100f1c" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" fill="#2a2e33">
+  <ellipse cx="198" cy="331" rx="170" ry="14" fill="#100f1c" opacity=".5"/>
+  <g class="snooze">
+  <!-- Slouch and cowlick -->
+  <path d="M140 273C94 251 73 193 102 123Q116 85 157 68Q130 40 141 35Q153 27 183 58Q172 30 185 31Q197 29 205 59C276 45 314 112 308 176C308 201 355 223 356 276Q355 327 291 324L167 321Z"/>
+  <path d="M107 131Q128 86 169 78M179 75l7-1" stroke="#5a626a" stroke-width="8" fill="none"/>
+  <!-- Cream face, tilted forward -->
+  <path fill="#fff4df" stroke="none" d="M108 184C98 133 152 92 182 147C210 86 282 105 281 177Q279 205 260 226Q320 298 270 317L166 313Q128 282 144 231Q113 222 108 184Z"/>
+  <g transform="rotate(-9 186 182)">
+    <path d="M129 176q9 12 25 3m57-1q13 11 29-3" fill="none"/>
+    <path d="M169 195Q181 184 198 195Q185 215 169 195Z" fill="#ffb64b" stroke-width="4"/>
+    <path d="M128 195l11 1m93-2h13" stroke="#f69e92" stroke-width="11"/>
+  </g>
+  <!-- One headphone slipping off -->
+  <path d="M88 183C45 45 255-16 303 125" fill="none" stroke-width="22"/>
+  <path d="M88 183C45 45 255-16 303 125" fill="none" stroke="#3daee9" stroke-width="11"/>
+  <path fill="#1d7fb8" d="M97 163Q62 161 67 202Q72 239 108 223Z"/>
+  <g transform="rotate(-14 297 158)">
+    <rect x="268" y="118" width="66" height="87" rx="31" fill="#1b6fa3"/>
+    <ellipse cx="309" cy="161" rx="29" ry="41" fill="#5fc3f5"/>
+    <path d="M293 146q5-14 14-14" stroke="#e3f5ff" stroke-width="5" fill="none"/>
+    <path d="M302 162q8 15 15-1" fill="none" stroke-width="4"/>
+  </g>
+  </g>
+  <path fill="#ffbd59" d="M276 308Q278 275 297 275Q311 271 316 292Q337 321 310 329L270 329Z"/>
+  <!-- Keyboard, sleepy flipper and lid -->
+  <path fill="#8f9ba6" d="M59 306L278 299Q278 331 240 331H75Z"/>
+  <path d="M298 218C282 224 208 248 220 281Q238 314 309 250"/>
+  <path stroke="#4d5a66" d="M242 284q20-1 38-16"/>
+  <path fill="#bdc7cf" d="M16 219Q10 205 27 204L168 211Q180 211 184 225L218 331L69 332Q56 332 52 318Z"/>
+  <path d="M27 216L140 221" stroke="#f3f7fa" stroke-width="4"/>
+  <path fill="#1793d1" stroke="none" d="M90 291L103 243L140 293L122 286Q112 269 109 286Z"/>
+  <path d="M154 303c-15-9-4-20 2-12 6-10 20 0-2 12" fill="#ff9eaa" stroke-width="3"/>
+</g>
+<path class="dream" d="M303 65l15-5-8 19 16-6m5-43 22-6-14 28 25-7" stroke="#cfeeff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
