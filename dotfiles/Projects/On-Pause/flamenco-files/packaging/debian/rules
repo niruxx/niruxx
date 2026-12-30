@@ -1,7 +1,0 @@
-#!/usr/bin/make -f
-# The Makefile does the work. Cargo comes from rustup if the distro's is too old.
-%:
-	dh $@
-
-override_dh_auto_install:
-	$(MAKE) install DESTDIR=$(CURDIR)/debian/flamenco-files PREFIX=/usr
