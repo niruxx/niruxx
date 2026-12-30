@@ -2,9 +2,9 @@
 """Build the fonts that are compiled into Flamenco Files (data/fonts/*.ttf).
 
 Material Symbols Rounded is ~15 MB with its 3,000+ icons. This keeps only the
-icons the app uses, found by scanning qml/ and src/ for every string that's also
+icons the app uses, found by scanning src/ for every string that's also
 an icon name (a few extra matches cost nothing), and writes data/icons.json
-(name → codepoint), which FIcon uses to show them. Google Sans Flex and Google
+(name → codepoint), which src/text.rs uses to show them. Google Sans Flex and Google
 Sans Code are cut down to Latin text. Variable axes (fill, weight, optical
 size) are kept, so icons still animate between outlined and filled.
 
@@ -14,8 +14,7 @@ FONT_DIR holds the full fonts (MaterialSymbolsRounded.ttf, GoogleSansFlex.ttf,
 GoogleSansCode.ttf). By default it's Flamenco Shell's assets/fonts. Needs
 fontTools (pip install fonttools).
 
-Run it again after using a new icon anywhere; at runtime a missing icon is
-reported once as "flamenco-files: icon not in the bundled font: …".
+Run it again after using a new icon anywhere; debug builds stop at a missing one.
 """
 import json
 import re
@@ -29,6 +28,7 @@ from fontTools.varLib import instancer
 root = Path(__file__).resolve().parent.parent
 candidates = [Path(sys.argv[1])] if len(sys.argv) > 1 else [
     Path("/usr/share/flamenco-shell/shell/assets/fonts"),
+    Path.home() / "Documents/GitHub/Flamenco/shell/assets/fonts",
     Path.home() / "Documents/GitHub/flamenco-shell/shell/assets/fonts",
 ]
 src = next((c for c in candidates if (c / "MaterialSymbolsRounded.ttf").exists()), None)
@@ -58,7 +58,7 @@ def ligatures(font):
 
 # every string literal in the code that could be an icon name
 used = set()
-for f in list((root / "qml").rglob("*.qml")) + list((root / "src").glob("*.cpp")):
+for f in (root / "src").glob("*.rs"):
     used.update(re.findall(r'"([a-z0-9_]{2,40})"', f.read_text()))
 
 icon_font = TTFont(src / "MaterialSymbolsRounded.ttf")

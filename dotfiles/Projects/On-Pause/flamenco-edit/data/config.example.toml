@@ -1,0 +1,43 @@
+# Quill's own settings. Copy to ~/.config/flamenco-edit/config.toml.
+# Every key is optional; these are the defaults.
+
+[font]
+family = ""              # empty: the monospace font from Flamenco Settings
+size = 11.5              # points
+
+[editor]
+tab_width = 4
+spaces = true            # Tab inserts spaces
+                         # both are guesses for new files: a file's own indent, a modeline
+                         # or an .editorconfig comes first
+margin = 80              # the column of the right margin
+autosave_minutes = 5     # when "Save by itself" is on
+restore_session = true   # reopen the last files, with their unsaved text
+date_formats = ["%x", "%x %X", "%Y-%m-%d", "%Y-%m-%d %H:%M", "%A, %e %B %Y", "%H:%M"]  # as in `man date`
+
+[window]
+width = 1180
+height = 760
+fade = "auto"            # auto, always or never. auto leaves it to Umbriel, which fades windows itself
+
+[theme]
+follow_shell = true      # take colors, fonts, roundness and motion from Flamenco Shell
+palette = "noir"         # used when follow_shell is off or the shell isn't installed
+mode = "dark"            # dark or light, same condition
+
+[spelling]
+language = ""            # a hunspell dictionary, like "en_GB". Empty: your system's language
+
+[print]
+paper = "a4"             # a4 or letter
+size = 9                 # points
+
+# Your own commands, in the Tools menu and on Ctrl+Alt+1 to 9. They run in the file's
+# folder, with QUILL_FILE, QUILL_LINE and QUILL_WORD set. Add as many as you like:
+#
+# [[tools]]
+# name = "Run make"
+# command = "make"
+# input = "none"         # selection (or the whole file if nothing is selected), file or none
+# output = "panel"       # panel, replace (what went in), insert, tab (a new one) or none
+# save = true            # save the file first

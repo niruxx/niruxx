@@ -1,55 +1,45 @@
 #!/usr/bin/env bash
-# Render the README screenshots into docs/screenshots, offscreen, from a
-# throwaway config (your own settings are left alone).
-#
-#   tools/screenshots.sh [BUILD_DIR]      (default: build)
-#
-# Each shot picks a shell palette and drives the app with FLAMENCO_FILES_EVAL.
+# Draw the README's screenshots into docs/screenshots, without a window and
+# without touching your files or settings. Needs ffmpeg for the sample pictures.
 set -euo pipefail
-
 root="$(cd "$(dirname "$0")/.." && pwd)"
-bin="$root/${1:-build}/flamenco-files"
+bin="${CARGO_TARGET_DIR:-$root/target}/release/flamenco-files"
+[ -x "$bin" ] || { echo "run make first" >&2; exit 1; }
 out="$root/docs/screenshots"
-cfg="$(mktemp -d)"
-trap 'rm -rf "$cfg"' EXIT
-mkdir -p "$out" "$cfg/flamenco"
-gh="$HOME/Documents/GitHub"
-# a folder of images for the thumbnail shots: the shell's screenshots when they're around
-shots_dir="${SHOTS_FOLDER:-$gh/flamenco-shell/docs/screenshots}"
-[ -d "$shots_dir" ] || shots_dir="$root/docs/screenshots"
+tmp="$(mktemp -d)"
+trap 'rm -rf "$tmp"' EXIT
+mkdir -p "$out" "$tmp"/{run,.config/flamenco,Desktop,Documents,Downloads,Music,Videos,Pictures,Projects/Flamenco}
+chmod 700 "$tmp/run"
+for d in Desktop Documents Music Pictures Videos; do echo "XDG_${d^^}_DIR=\"\$HOME/$d\""; done > "$tmp/.config/user-dirs.dirs"
+echo 'XDG_DOWNLOAD_DIR="$HOME/Downloads"' >> "$tmp/.config/user-dirs.dirs"
 
-# palette, mode, roundness
-theme() {
-    cat > "$cfg/flamenco/settings.json" <<JSON
-{"appearance": {"palette": "$1", "mode": "$2", "roundness": ${3:-1}}, "general": {"use24h": true}}
-JSON
-}
-# view mode, grid size, window width, height
-view() {
-    printf '[view]\nviewMode=%s\ngridSize=%s\nwindowWidth=%s\nwindowHeight=%s\n' "$1" "${2:-72}" "${3:-1180}" "${4:-760}" > "$cfg/flamenco/files.conf"
-}
-# name, folder, delay, eval steps
-shot() {
-    echo "  $1"
-    XDG_CONFIG_HOME="$cfg" XDG_CURRENT_DESKTOP=niri QT_QPA_PLATFORM=offscreen \
-        FLAMENCO_FILES_SCREENSHOT="$out/$1" FLAMENCO_FILES_SCREENSHOT_DELAY="${3:-3500}" \
-        FLAMENCO_FILES_EVAL="${4:-}" timeout 30 "$bin" "$2" >/dev/null 2>&1 || true
-}
-
-echo "Rendering into $out"
-theme gruvbox dark;     view grid;            shot home-gruvbox.png "$HOME"
-theme catppuccin dark 1.4; view grid;         shot home-catppuccin.png "$HOME" 4500 "newTab(Ops.homePath + \"/Documents\", false); newTab(Ops.homePath + \"/Downloads\", false)"
-theme flamenco light;   view grid 128;        shot thumbnails-light.png "$shots_dir" 5500
-theme flamenco light;   view list;            shot list-light.png "$shots_dir" 4000 "current.model.select(3, \"replace\")"
-theme flamenco dark;    view grid;            shot context-menu.png "$HOME" 4500 "current.model.select(1, \"replace\"); showItemMenu(current, Qt.point(520, 150))"
-theme rosepine dark;    view grid;            shot properties.png "$gh" 5500 "properties([\"$gh/flamenco-shell\"])"
-theme nord dark;        view list;            shot search.png "$gh/flamenco-shell/shell" 6000 "current.openSearch(); current.model.recursive = true; current.model.filter = \"qml\""
-theme dracula dark;     view grid;            shot new-folder.png "$HOME/Documents" 4000 "promptNewFolder(current)"
-theme everforest light; view grid;            shot empty.png "$HOME/Templates"
-
-# a strip of palettes, smaller windows
-for p in flamenco:dark catppuccin:dark nord:light tokyonight:dark everforest:dark rosepine:light; do
-    theme "${p%%:*}" "${p##*:}"; view grid 64 900 560
-    shot "palette-${p%%:*}.png" "$HOME"
+cd "$tmp/Projects/Flamenco"
+for f in assets:24 config:8 docs:12 packages:31 scripts:17 src:46; do
+    mkdir "${f%:*}"
+    for i in $(seq "${f#*:}"); do echo "$i" > "${f%:*}/note $i.txt"; done
 done
-echo "done"
+head -c 4200 /dev/zero > README.md; head -c 35149 /dev/zero > LICENSE
+head -c 900 /dev/zero > build.sh; head -c 640 /dev/zero > settings.json
+i=0
+for c in "897bff:140a2c" "c58cff:1b1030" "5e7bff:0a1030" "ff9ecf:3a1450" "b9adff:4b3f8f" "7be0ff:1a1440"; do
+    i=$((i + 1))
+    ffmpeg -loglevel error -f lavfi -i "gradients=s=1280x860:c0=0x${c%:*}:c1=0x${c#*:}:seed=$i:duration=1" -frames:v 1 "$tmp/Pictures/Dusk $i.png"
+done
+
+settings() { echo "{\"appearance\":{\"palette\":\"noir\",\"accentOverride\":\"#897bff\",\"mode\":\"$1\"}}" > "$tmp/.config/flamenco/settings.json"; }
+shot() { # name, script, folder
+    env -i PATH="$PATH" HOME="$tmp" XDG_RUNTIME_DIR="$tmp/run" FLAMENCO_FILES_HEADLESS=1240x720@2 \
+        FLAMENCO_FILES_SCRIPT="wait 900; $2; shot $out/$1.png; quit" timeout 30 "$bin" "$3" 2>/dev/null
+}
+here="$tmp/Projects/Flamenco"
+settings dark
+shot grid "click 333 200; wait 100; move 700 600; wait 600" "$here"
+shot menu "right 495 200; wait 200; move 560 258; wait 600" "$here"
+shot list "key ctrl+t; wait 300; key ctrl+2; click 600 300; wait 700" "$here"
+rm "$tmp/.config/flamenco/files.json"
+shot pictures "click 495 200; wait 700" "$tmp/Pictures"
+shot properties "click 333 200; key alt+enter; wait 900" "$here"
+shot shortcuts "key f1; wait 800" "$here"
+settings light
+shot light "click 333 200; wait 100; move 700 600; wait 600" "$here"
+ls "$out"

@@ -7,12 +7,12 @@ root = Path(__file__).resolve().parent.parent
 FONT = "'Google Sans Flex', 'Google Sans', Inter, Roboto, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
 
 THEMES = {
-    "dark": dict(bg="#140f10", surface="#1d1617", high="#281e20", highest="#34272a", border="#46343a",
-                 text="#f5e9e7", dim="#b9a3a2", accent="#ff5d73", on="#2a0910", accent2="#ffb867", accent3="#e98aa8",
-                 back="#a3394b", blob=0.38, shadow=0.35),
-    "light": dict(bg="#fbf3f1", surface="#ffffff", high="#f4e8e5", highest="#ebdad6", border="#ddc6c2",
-                  text="#2b1b1c", dim="#7b6564", accent="#d0304d", on="#ffffff", accent2="#b8740f", accent3="#a8456a",
-                  back="#e58a9a", blob=0.22, shadow=0.12),
+    "dark": dict(bg="#08070d", surface="#110f19", high="#1b1826", highest="#282437", border="#393350",
+                 text="#ece9fb", dim="#a39db8", accent="#897bff", on="#120b33", accent2="#b9adff", accent3="#c58cff",
+                 back="#b9adff", blob=0.30, shadow=0.5),
+    "light": dict(bg="#f5f3ff", surface="#ffffff", high="#ece8fb", highest="#ddd7f4", border="#cbc3ea",
+                  text="#1d1930", dim="#6a6382", accent="#6a5ae0", on="#ffffff", accent2="#8f7ff5", accent3="#9a55d8",
+                  back="#a79cf0", blob=0.2, shadow=0.12),
 }
 
 
@@ -31,8 +31,8 @@ def banner(t):
     p = THEMES[t]
     s = []
     a = s.append
-    a(f'<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Flamenco Files: a Material 3 Expressive file manager for Flamenco Shell">')
-    a('<title>Flamenco Files: a Material 3 Expressive file manager for Flamenco Shell</title>')
+    a(f'<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Sombra Files: a toolkit-free file manager for Flamenco Shell">')
+    a('<title>Sombra Files: a toolkit-free file manager for Flamenco Shell</title>')
     a('<defs>')
     a(f'<linearGradient id="badge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{p["accent"]}"/><stop offset="1" stop-color="{p["accent2"]}"/></linearGradient>')
     for i, c in enumerate([p["accent"], p["accent2"], p["accent3"]]):
@@ -56,13 +56,13 @@ def banner(t):
     a(f'<path d="M20 42a6 6 0 0 1 6-6h44a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z" fill="{p["on"]}"/>')
     a('</g>')
 
-    a(f'<text x="64" y="236" font-family="{FONT}" font-size="64" font-weight="800" fill="{p["text"]}" letter-spacing="-1.5">Flamenco Files</text>')
-    a(f'<text x="66" y="276" font-family="{FONT}" font-size="22" fill="{p["dim"]}">A Material 3 Expressive file manager that</text>')
+    a(f'<text x="64" y="236" font-family="{FONT}" font-size="64" font-weight="800" fill="{p["text"]}" letter-spacing="-1.5">Sombra Files</text>')
+    a(f'<text x="66" y="276" font-family="{FONT}" font-size="22" fill="{p["dim"]}">A file manager in pure Rust that</text>')
     a(f'<text x="66" y="306" font-family="{FONT}" font-size="22" fill="{p["dim"]}">follows Flamenco Shell’s theme, live.</text>')
 
     # chips
     x = 64
-    for i, label in enumerate(["Qt 6", "niri", "Hyprland", "KDE", "GNOME"]):
+    for i, label in enumerate(["Rust", "Wayland", "OpenGL ES", "Samba"]):
         w = 22 + len(label) * 8.6
         fill, fg = (p["accent"], p["on"]) if i == 0 else (p["highest"], p["text"])
         a(f'<rect x="{x:.1f}" y="340" width="{w:.1f}" height="34" rx="17" fill="{fill}"/>')

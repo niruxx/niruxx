@@ -1,0 +1,47 @@
+# Vesper's own settings. Copy to ~/.config/vesper/config.toml.
+# Every key is optional; these are the defaults. Changes show up at once in open windows,
+# and the settings card (Ctrl+,) edits this file for you.
+
+[font]
+family = "Google Sans Code"
+fallback = []            # family names in order of preference
+bold_family = ""         # empty uses the main family
+italic_family = ""
+size = 11.0              # points
+line_height = 1.0        # multiplier, 0.75 to 3
+letter_spacing = 0.0     # extra logical pixels, -3 to 20
+minimum_contrast = 1.0   # text contrast ratio, 1 (off) to 21
+ui_family = "Google Sans Flex"   # title bar and tabs
+
+[window]
+status_bar = true
+hide_single_tab = false  # hide the title bar and buttons with one tab
+columns = 100
+rows = 28
+padding = 14             # logical pixels around the text
+opacity = 1.0
+
+[terminal]
+cursor = "block"         # block, beam or underline
+blink = false
+scrollback = 10000
+# shell = "/usr/bin/zsh" # default: your login shell
+confirm_close = true     # ask first when something is still running
+
+[theme]
+follow_shell = true      # take colors (and only colors) from Flamenco Shell
+palette = "noir"         # used when follow_shell is off or the shell isn't installed
+mode = "dark"            # dark or light, same condition
+
+[motion]
+style = "expressive"     # expressive, smooth, snappy or minimal (fades only)
+speed = 1.0              # 2 is twice as fast, 0 turns animations off
+
+[keys]
+alt_numbers = true       # false sends Alt+1–9 to the program
+
+[keys.bindings]
+# Override shortcuts by action. Set an empty string to disable one.
+# new_tab = "Ctrl+Alt+T"
+# copy = "Ctrl+Shift+C"
+# fullscreen = ""

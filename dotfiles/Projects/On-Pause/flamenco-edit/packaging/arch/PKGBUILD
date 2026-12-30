@@ -1,25 +1,34 @@
 # Maintainer: niruxxdaboi
 # Builds from this checkout: cd packaging/arch && makepkg -si
 pkgname=flamenco-edit
-pkgver=0.1.0
+pkgver=0.2.0
 pkgrel=1
-pkgdesc='A Material 3 Expressive text editor for Flamenco Shell'
+pkgdesc="Quill, a small Wayland text editor in Flamenco's black and purple"
 arch=('x86_64' 'aarch64')
 url='https://github.com/niruxx/flamenco-edit'
 license=('unknown' 'Apache-2.0' 'OFL-1.1')  # the app: none chosen yet; Material Symbols: Apache-2.0; Google Sans: OFL-1.1
-depends=('qt6-base' 'qt6-declarative' 'syntax-highlighting' 'hicolor-icon-theme')
-makedepends=('cmake')
-optdepends=(
-    'flamenco-shell: theme, palettes and fonts that match the shell'
-    'flamenco-files: "Show in Files"'
-    'matugen: colors from the wallpaper'
-)
+depends=('wayland' 'libglvnd' 'libxkbcommon' 'gcc-libs' 'hicolor-icon-theme')
+makedepends=('cargo')
+options=('!debug')  # cargo strips the program itself
+optdepends=('flamenco-shell: colors, fonts and motion that match the shell'
+            'hunspell: spell checking, with a dictionary such as hunspell-en_us'
+            'cups: printing'
+            'git: marks beside changed lines'
+            'matugen: colors from the wallpaper'
+            'polkit: saving system files'
+            'glib2: saving system files'
+            'vesper: Terminal here')
 
 build() {
-    cmake -B build -S "$startdir/../.." -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
-    cmake --build build
+    cd "$startdir/../.."
+    CARGO_TARGET_DIR="$srcdir/target" cargo build --release --locked
 }
 
 package() {
-    DESTDIR="$pkgdir" cmake --install build
+    cd "$startdir/../.."
+    install -Dm755 "$srcdir/target/release/flamenco-edit" "$pkgdir/usr/bin/flamenco-edit"
+    install -Dm644 data/flamenco-edit.desktop -t "$pkgdir/usr/share/applications"
+    install -Dm644 data/flamenco-edit.svg -t "$pkgdir/usr/share/icons/hicolor/scalable/apps"
+    install -Dm644 data/config.example.toml -t "$pkgdir/usr/share/doc/$pkgname"
+    install -Dm644 data/fonts/*.txt -t "$pkgdir/usr/share/licenses/$pkgname"
 }

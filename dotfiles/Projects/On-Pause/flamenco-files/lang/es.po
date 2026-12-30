@@ -1,0 +1,1616 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/access.rs
+msgid "Back"
+msgstr "Atrás"
+
+#: src/access.rs
+msgid "Forward"
+msgstr "Adelante"
+
+#: src/access.rs
+msgid "Up one folder"
+msgstr "Subir una carpeta"
+
+#: src/access.rs
+msgid "Menu"
+msgstr "Menú"
+
+#: src/access.rs
+msgid "Clear the search"
+msgstr "Borrar la búsqueda"
+
+#: src/access.rs
+msgid "Folders inside"
+msgstr "Subcarpetas"
+
+#: src/access.rs
+msgid "Minimize"
+msgstr "Minimizar"
+
+#: src/access.rs
+msgid "Maximize"
+msgstr "Maximizar"
+
+#: src/access.rs
+msgid "Close the window"
+msgstr "Cerrar la ventana"
+
+#: src/access.rs
+msgid "Close the tab"
+msgstr "Cerrar la pestaña"
+
+#: src/access.rs
+msgid "Stop"
+msgstr "Detener"
+
+#: src/access.rs
+msgid "Close the preview"
+msgstr "Cerrar la vista previa"
+
+#: src/access.rs
+msgid "Play or pause"
+msgstr "Reproducir o pausar"
+
+#: src/access.rs
+msgid "Search"
+msgstr "Buscar"
+
+#: src/access.rs
+msgid "Type a path"
+msgstr "Escribir una ruta"
+
+#: src/access.rs
+msgid "Grid"
+msgstr "Cuadrícula"
+
+#: src/access.rs
+msgid "List"
+msgstr "Lista"
+
+#: src/access.rs
+msgid "New tab"
+msgstr "Nueva pestaña"
+
+#: src/access.rs
+msgid "Eject"
+msgstr "Expulsar"
+
+#: src/access.rs
+msgid "Connect to a server"
+msgstr "Conectar a un servidor"
+
+#: src/access.rs
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: src/access.rs
+msgid "Open"
+msgstr "Abrir"
+
+#: src/access.rs
+msgid "Name"
+msgstr "Nombre"
+
+#: src/access.rs
+msgid "On"
+msgstr "Activado"
+
+#: src/access.rs
+msgid "Tabs"
+msgstr "Pestañas"
+
+#: src/app.rs
+msgid "Still working on your files. Close again to stop that."
+msgstr "Aún se está trabajando con tus archivos. Cierra otra vez para detenerlo."
+
+#: src/apps.rs
+msgid "Folder"
+msgstr "Carpeta"
+
+#: src/apps.rs
+msgid "Build script"
+msgstr "Script de compilación"
+
+#: src/apps.rs
+msgid "Text"
+msgstr "Texto"
+
+#: src/apps.rs
+msgid "Markdown"
+msgstr "Markdown"
+
+#: src/apps.rs
+msgid "Source code"
+msgstr "Código fuente"
+
+#: src/apps.rs
+msgid "Configuration"
+msgstr "Configuración"
+
+#: src/apps.rs
+msgid "Script"
+msgstr "Script"
+
+#: src/apps.rs
+msgid "Image"
+msgstr "Imagen"
+
+#: src/apps.rs
+msgid "Video"
+msgstr "Vídeo"
+
+#: src/apps.rs
+msgid "Audio"
+msgstr "Audio"
+
+#: src/apps.rs
+msgid "PDF"
+msgstr "PDF"
+
+#: src/apps.rs
+msgid "Document"
+msgstr "Documento"
+
+#: src/apps.rs
+msgid "Spreadsheet"
+msgstr "Hoja de cálculo"
+
+#: src/apps.rs
+msgid "Presentation"
+msgstr "Presentación"
+
+#: src/apps.rs
+msgid "Font"
+msgstr "Fuente"
+
+#: src/apps.rs
+msgid "Disk image"
+msgstr "Imagen de disco"
+
+#: src/apps.rs
+msgid "Program"
+msgstr "Programa"
+
+#: src/apps.rs
+msgid "Binary"
+msgstr "Binario"
+
+#: src/apps.rs
+msgid "Archive"
+msgstr "Archivo comprimido"
+
+#: src/apps.rs
+msgid "File"
+msgstr "Archivo"
+
+#: src/draw.rs
+msgid "Recent"
+msgstr "Recientes"
+
+#: src/draw.rs
+msgid "Starred"
+msgstr "Destacados"
+
+#: src/draw.rs
+msgid "Trash"
+msgstr "Papelera"
+
+#: src/draw.rs
+msgid "Bookmarks"
+msgstr "Marcadores"
+
+#: src/draw.rs
+msgid "Devices"
+msgstr "Dispositivos"
+
+#: src/draw.rs
+#, brace-format
+msgid "{free} free of {total}"
+msgstr "{free} libres de {total}"
+
+#: src/draw.rs
+msgid "Not mounted"
+msgstr "Sin montar"
+
+#: src/draw.rs
+msgid "Network"
+msgstr "Red"
+
+#: src/draw.rs
+#, brace-format
+msgid "Search in {place}…"
+msgstr "Buscar en {place}…"
+
+#: src/draw.rs
+msgid "Text in files"
+msgstr "Texto en archivos"
+
+#: src/draw.rs
+#, brace-format
+msgid "{folders} and {size}"
+msgstr "{folders} y {size}"
+
+#: src/draw.rs
+#, brace-format
+msgid "{n} selected ({what})"
+msgid_plural "{n} selected ({what})"
+msgstr[0] "{n} seleccionado ({what})"
+msgstr[1] "{n} seleccionados ({what})"
+
+#: src/draw.rs
+msgid "searching…"
+msgstr "buscando…"
+
+#: src/draw.rs
+#, brace-format
+msgid "In {place}"
+msgstr "En {place}"
+
+#: src/draw.rs
+msgid "In this folder"
+msgstr "En esta carpeta"
+
+#: src/draw.rs
+msgid "Empty"
+msgstr "Vacía"
+
+#: src/draw.rs
+#, brace-format
+msgid "Close {name}"
+msgstr "Cerrar {name}"
+
+#: src/draw.rs
+#, brace-format
+msgid "Open {name}"
+msgstr "Abrir {name}"
+
+#: src/draw.rs
+msgid "Nothing in this folder or the ones inside it fits."
+msgstr "Nada en esta carpeta ni en sus subcarpetas coincide."
+
+#: src/draw.rs
+msgid "Nothing here fits. “Folders inside” looks further."
+msgstr "Aquí no hay coincidencias. «Subcarpetas» busca más allá."
+
+#: src/draw.rs
+msgid "No matches"
+msgstr "Sin resultados"
+
+#: src/draw.rs
+#, brace-format
+msgid "No matches for “{name}”"
+msgstr "Sin resultados para «{name}»"
+
+#: src/draw.rs
+msgid "Nothing recent"
+msgstr "Nada reciente"
+
+#: src/draw.rs
+msgid "Files you open in any app show up here."
+msgstr "Aquí aparecen los archivos que abres en cualquier aplicación."
+
+#: src/draw.rs
+msgid "No stars yet"
+msgstr "Aún no hay destacados"
+
+#: src/draw.rs
+msgid "Right-click a file or folder and choose “Add a star” to find it here."
+msgstr "Haz clic derecho en un archivo o una carpeta y elige «Destacar» para encontrarlo aquí."
+
+#: src/draw.rs
+msgid "No servers yet"
+msgstr "Aún no hay servidores"
+
+#: src/draw.rs
+msgid "Servers that announce themselves show up here. You can also connect to one by its name or address."
+msgstr "Aquí aparecen los servidores que se anuncian. También puedes conectar por nombre o dirección."
+
+#: src/draw.rs
+msgid "The trash is empty"
+msgstr "La papelera está vacía"
+
+#: src/draw.rs
+msgid "Things you delete wait here until you empty it."
+msgstr "Lo que eliminas espera aquí hasta que la vacíes."
+
+#: src/draw.rs
+msgid "Nothing is shared"
+msgstr "No hay nada compartido"
+
+#: src/draw.rs
+msgid "This server has no folders you can open."
+msgstr "Este servidor no tiene carpetas que puedas abrir."
+
+#: src/draw.rs
+msgid "This folder is empty"
+msgstr "Esta carpeta está vacía"
+
+#: src/draw.rs
+msgid "Drop files here, or paste them with Ctrl+V."
+msgstr "Arrastra archivos aquí o pégalos con Ctrl+V."
+
+#: src/draw.rs
+#, brace-format
+msgid "Sign in to {h}"
+msgstr "Iniciar sesión en {h}"
+
+#: src/draw.rs
+msgid "This server wants a user name and password."
+msgstr "Este servidor pide un nombre de usuario y una contraseña."
+
+#: src/draw.rs
+msgid "Sign in"
+msgstr "Iniciar sesión"
+
+#: src/draw.rs
+msgid "It isn't there"
+msgstr "No está ahí"
+
+#: src/draw.rs
+msgid "This folder was moved, renamed or deleted."
+msgstr "Esta carpeta se movió, cambió de nombre o se eliminó."
+
+#: src/draw.rs
+msgid "Can't open this"
+msgstr "No se puede abrir"
+
+#: src/draw.rs
+msgid "Try again"
+msgstr "Reintentar"
+
+#: src/draw.rs
+msgid "Done"
+msgstr "Listo"
+
+#: src/draw.rs
+msgid "Getting ready…"
+msgstr "Preparando…"
+
+#: src/draw.rs
+msgid "Redo"
+msgstr "Rehacer"
+
+#: src/draw.rs
+msgid "Undo"
+msgstr "Deshacer"
+
+#: src/draw.rs
+msgid "New folder"
+msgstr "Nueva carpeta"
+
+#: src/draw.rs
+msgid "New file"
+msgstr "Nuevo archivo"
+
+#: src/draw.rs
+msgid "Compress"
+msgstr "Comprimir"
+
+#: src/draw.rs
+msgid "Delete it for good?"
+msgstr "¿Eliminar definitivamente?"
+
+#: src/draw.rs
+#, brace-format
+msgid "Delete {n} item for good?"
+msgid_plural "Delete {n} items for good?"
+msgstr[0] "¿Eliminar definitivamente {n} elemento?"
+msgstr[1] "¿Eliminar definitivamente {n} elementos?"
+
+#: src/draw.rs
+msgid "Empty the trash?"
+msgstr "¿Vaciar la papelera?"
+
+#: src/draw.rs
+msgid "Open with"
+msgstr "Abrir con"
+
+#: src/draw.rs
+msgid "That folder is already there"
+msgstr "Esa carpeta ya existe"
+
+#: src/draw.rs
+msgid "That name is already taken"
+msgstr "Ese nombre ya está en uso"
+
+#: src/draw.rs
+msgid "Keyboard shortcuts"
+msgstr "Atajos de teclado"
+
+#: src/draw.rs
+msgid "Settings"
+msgstr "Ajustes"
+
+#: src/draw.rs
+msgid "Between two dates"
+msgstr "Entre dos fechas"
+
+#: src/draw.rs
+msgid "OK"
+msgstr "Aceptar"
+
+#: src/draw.rs
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/draw.rs
+msgid "Create"
+msgstr "Crear"
+
+#: src/draw.rs
+msgid "Each folder keeps its view"
+msgstr "Cada carpeta conserva su vista"
+
+#: src/draw.rs
+msgid "Grid or list, size and order"
+msgstr "Cuadrícula o lista, tamaño y orden"
+
+#: src/draw.rs
+msgid "Open the last tabs again"
+msgstr "Abrir de nuevo las últimas pestañas"
+
+#: src/draw.rs
+msgid "When Files starts without a folder to show"
+msgstr "Cuando Files se inicia sin una carpeta que mostrar"
+
+#: src/draw.rs
+msgid "Typing searches"
+msgstr "Escribir busca"
+
+#: src/draw.rs
+msgid "Instead of jumping to the name"
+msgstr "En vez de saltar al nombre"
+
+#: src/draw.rs
+msgid "Show every folder like this one"
+msgstr "Mostrar todas las carpetas como esta"
+
+#: src/draw.rs
+msgid "Connect"
+msgstr "Conectar"
+
+#: src/draw.rs
+msgid "Delete"
+msgstr "Eliminar"
+
+#: src/draw.rs
+#, brace-format
+msgid "“{name}” won't go to the trash, and you can't undo this."
+msgstr "«{name}» no irá a la papelera y no podrás deshacerlo."
+
+#: src/draw.rs
+msgid "They won't go to the trash, and you can't undo this."
+msgstr "No irán a la papelera y no podrás deshacerlo."
+
+#: src/draw.rs
+msgid "Everything in it is deleted for good. You can't undo this."
+msgstr "Todo su contenido se elimina definitivamente. No podrás deshacerlo."
+
+#: src/draw.rs
+msgid "Size"
+msgstr "Tamaño"
+
+#: src/draw.rs
+msgid "Read"
+msgstr "Leer"
+
+#: src/draw.rs
+msgid "Write"
+msgstr "Escribir"
+
+#: src/draw.rs
+msgid "Run"
+msgstr "Ejecutar"
+
+#: src/draw.rs
+msgid "Enter"
+msgstr "Entrar"
+
+#: src/draw.rs
+msgid "Owner"
+msgstr "Propietario"
+
+#: src/draw.rs
+msgid "Group"
+msgstr "Grupo"
+
+#: src/draw.rs
+msgid "Others"
+msgstr "Otros"
+
+#: src/draw.rs
+msgid "No app has that name"
+msgstr "Ninguna aplicación se llama así"
+
+#: src/draw.rs
+msgid "Already there"
+msgstr "Ya existe"
+
+#: src/draw.rs
+msgid "New one"
+msgstr "Nuevo"
+
+#: src/draw.rs
+msgid "newer"
+msgstr "más reciente"
+
+#: src/draw.rs
+msgid "Merging keeps what's in both. You're asked about files with the same name."
+msgstr "Al combinar se conserva el contenido de ambas. Se te preguntará por los archivos con el mismo nombre."
+
+#: src/draw.rs
+msgid "One is a folder and the other is a file, so both have to stay."
+msgstr "Uno es una carpeta y el otro un archivo, así que ambos deben quedarse."
+
+#: src/draw.rs
+msgid "Replacing deletes the one that's already there."
+msgstr "Al reemplazar se elimina el que ya existe."
+
+#: src/draw.rs
+msgid "Merge"
+msgstr "Combinar"
+
+#: src/draw.rs
+msgid "Replace"
+msgstr "Reemplazar"
+
+#: src/draw.rs
+msgid "Keep both"
+msgstr "Conservar ambos"
+
+#: src/draw.rs
+msgid "Skip"
+msgstr "Omitir"
+
+#: src/draw.rs
+msgid "Type a path (Tab completes)"
+msgstr "Escribir una ruta (Tab completa)"
+
+#: src/draw.rs
+msgid "Back, also Backspace"
+msgstr "Atrás, también Retroceso"
+
+#: src/draw.rs
+msgid "Next tab"
+msgstr "Pestaña siguiente"
+
+#: src/draw.rs
+msgid "New window"
+msgstr "Nueva ventana"
+
+#: src/draw.rs
+msgid "Preview"
+msgstr "Vista previa"
+
+#: src/draw.rs
+msgid "Open a folder in the list"
+msgstr "Abrir una carpeta en la lista"
+
+#: src/draw.rs
+msgid "Zoom, also Ctrl +, − and 0"
+msgstr "Zoom, también Ctrl +, − y 0"
+
+#: src/draw.rs
+msgid "Hidden files"
+msgstr "Archivos ocultos"
+
+#: src/draw.rs
+msgid "Copy"
+msgstr "Copiar"
+
+#: src/draw.rs
+msgid "Cut"
+msgstr "Cortar"
+
+#: src/draw.rs
+msgid "Paste"
+msgstr "Pegar"
+
+#: src/draw.rs
+msgid "Select all"
+msgstr "Seleccionar todo"
+
+#: src/draw.rs
+msgid "Rename, or click the name"
+msgstr "Renombrar, o clic en el nombre"
+
+#: src/draw.rs
+msgid "Move to the trash"
+msgstr "Mover a la papelera"
+
+#: src/draw.rs
+msgid "Delete for good"
+msgstr "Eliminar definitivamente"
+
+#: src/draw.rs
+msgid "Properties"
+msgstr "Propiedades"
+
+#: src/draw.rs
+msgid "Bookmark"
+msgstr "Añadir marcador"
+
+#: src/draw.rs
+msgid "Terminal here"
+msgstr "Terminal aquí"
+
+#: src/loc.rs
+msgid "Home"
+msgstr "Carpeta personal"
+
+#: src/loc.rs
+msgid "File system"
+msgstr "Sistema de archivos"
+
+#: src/ops.rs
+#, brace-format
+msgid "…and {more} more"
+msgstr "…y {more} más"
+
+#: src/ops.rs
+#, brace-format
+msgid "{name} · {done} of {all}"
+msgstr "{name} · {done} de {all}"
+
+#: src/ops.rs
+msgid "links to folders can't be copied there"
+msgstr "los enlaces a carpetas no se pueden copiar ahí"
+
+#: src/ops.rs
+msgid "a folder can't go inside itself"
+msgstr "una carpeta no puede ir dentro de sí misma"
+
+#: src/ops.rs
+#, brace-format
+msgid "Copied “{name}”, but couldn't remove the original: {e}"
+msgstr "Se copió «{name}», pero no se pudo quitar el original: {e}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Couldn't move “{name}”: {e}"
+msgstr "No se pudo mover «{name}»: {e}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Couldn't copy “{name}”: {e}"
+msgstr "No se pudo copiar «{name}»: {e}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Moving {name}"
+msgstr "Moviendo {name}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Copying {name}"
+msgstr "Copiando {name}"
+
+#: src/ops.rs
+msgid "that can't go in the trash"
+msgstr "eso no puede ir a la papelera"
+
+#: src/ops.rs
+#, brace-format
+msgid "Moving {name} to the trash"
+msgstr "Moviendo {name} a la papelera"
+
+#: src/ops.rs
+#, brace-format
+msgid "Couldn't trash “{name}”: {e}"
+msgstr "No se pudo mover «{name}» a la papelera: {e}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Moved “{name}” to the trash"
+msgstr "«{name}» está en la papelera"
+
+#: src/ops.rs
+#, brace-format
+msgid "Moved {n} item to the trash"
+msgid_plural "Moved {n} items to the trash"
+msgstr[0] "{n} elemento movido a la papelera"
+msgstr[1] "{n} elementos movidos a la papelera"
+
+#: src/ops.rs
+msgid "Did it again"
+msgstr "Rehecho"
+
+#: src/ops.rs
+#, brace-format
+msgid "Put back {n} item"
+msgid_plural "Put back {n} items"
+msgstr[0] "{n} elemento restaurado"
+msgstr[1] "{n} elementos restaurados"
+
+#: src/ops.rs
+#, brace-format
+msgid "There's no record of where “{name}” came from"
+msgstr "No consta de dónde venía «{name}»"
+
+#: src/ops.rs
+msgid "Restoring"
+msgstr "Restaurando"
+
+#: src/ops.rs
+msgid "Moving again"
+msgstr "Moviendo otra vez"
+
+#: src/ops.rs
+msgid "Moving back"
+msgstr "Devolviendo a su sitio"
+
+#: src/ops.rs
+#, brace-format
+msgid "Deleting {name}"
+msgstr "Eliminando {name}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Couldn't delete “{name}”: {e}"
+msgstr "No se pudo eliminar «{name}»: {e}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Deleted {name}"
+msgstr "{name}: eliminado"
+
+#: src/ops.rs
+msgid "Emptying the trash"
+msgstr "Vaciando la papelera"
+
+#: src/ops.rs
+msgid "bsdtar (libarchive) isn't installed"
+msgstr "bsdtar (libarchive) no está instalado"
+
+#: src/ops.rs
+msgid "it failed"
+msgstr "ha fallado"
+
+#: src/ops.rs
+#, brace-format
+msgid "Extracting “{name}”"
+msgstr "Extrayendo «{name}»"
+
+#: src/ops.rs
+#, brace-format
+msgid "{name} contents"
+msgstr "Contenido de {name}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Extracted “{name}”"
+msgstr "«{name}» extraído"
+
+#: src/ops.rs
+#, brace-format
+msgid "Couldn't extract “{name}”: {e}"
+msgstr "No se pudo extraer «{name}»: {e}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Compressing to “{name}”"
+msgstr "Comprimiendo en «{name}»"
+
+#: src/ops.rs
+#, brace-format
+msgid "Created “{name}”"
+msgstr "«{name}» creado"
+
+#: src/ops.rs
+#, brace-format
+msgid "Couldn't create “{name}”: {e}"
+msgstr "No se pudo crear «{name}»: {e}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Opening “{name}”"
+msgstr "Abriendo «{name}»"
+
+#: src/ops.rs
+#, brace-format
+msgid "Couldn't open “{name}”: {e}"
+msgstr "No se pudo abrir «{name}»: {e}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Saving “{name}” to the server"
+msgstr "Guardando «{name}» en el servidor"
+
+#: src/ops.rs
+#, brace-format
+msgid "someone else changed it there. Your version is in {place}"
+msgstr "otra persona lo cambió allí. Tu versión está en {place}"
+
+#: src/ops.rs
+#, brace-format
+msgid "Saved “{name}” to the server"
+msgstr "«{name}» guardado en el servidor"
+
+#: src/ops.rs
+#, brace-format
+msgid "Couldn't save “{name}”: {e}"
+msgstr "No se pudo guardar «{name}»: {e}"
+
+#: src/places.rs
+#, brace-format
+msgid "{size} drive"
+msgstr "Unidad de {size}"
+
+#: src/places.rs
+msgid "udisks2 isn't installed"
+msgstr "udisks2 no está instalado"
+
+#: src/places.rs
+#, brace-format
+msgid "Couldn't mount the drive: {e}"
+msgstr "No se pudo montar la unidad: {e}"
+
+#: src/places.rs
+msgid "The drive is mounted, but udisks didn't say where"
+msgstr "La unidad está montada, pero udisks no dijo dónde"
+
+#: src/places.rs
+#, brace-format
+msgid "Couldn't unmount the drive. Is a file on it still open? ({e})"
+msgstr "No se pudo desmontar la unidad. ¿Sigue abierto algún archivo? ({e})"
+
+#: src/places.rs
+#, brace-format
+msgid "Unmounted, but couldn't power the drive off: {e}"
+msgstr "Desmontada, pero no se pudo apagar la unidad: {e}"
+
+#: src/places.rs
+msgid "It's safe to unplug the drive now"
+msgstr "Ya puedes desconectar la unidad"
+
+#: src/places.rs
+msgid "Unmounted the drive"
+msgstr "Unidad desmontada"
+
+#: src/preview.rs
+msgid "It's too big to fetch from the server for a preview."
+msgstr "Es demasiado grande para traerlo del servidor para una vista previa."
+
+#: src/preview.rs
+msgid "It couldn't be fetched from the server."
+msgstr "No se pudo traer del servidor."
+
+#: src/preview.rs
+msgid "Sound and video on a server can't be previewed. Open it instead."
+msgstr "El sonido y el vídeo de un servidor no tienen vista previa. Ábrelos."
+
+#: src/preview.rs
+msgid "It isn't an ordinary file."
+msgstr "No es un archivo normal."
+
+#: src/preview.rs
+msgid "Install poppler to see PDF files here."
+msgstr "Instala poppler para ver archivos PDF aquí."
+
+#: src/preview.rs
+msgid "Install ffmpeg to play sound and video here."
+msgstr "Instala ffmpeg para reproducir sonido y vídeo aquí."
+
+#: src/preview.rs
+msgid "There's no preview for this type of file."
+msgstr "No hay vista previa para este tipo de archivo."
+
+#: src/preview.rs
+msgid "This file is broken."
+msgstr "Este archivo está dañado."
+
+#: src/preview.rs
+#, brace-format
+msgid "Page {page} of {count}"
+msgstr "Página {page} de {count}"
+
+#: src/preview.rs
+#, brace-format
+msgid "Page {page}"
+msgstr "Página {page}"
+
+#: src/preview.rs
+msgid "This page couldn't be drawn"
+msgstr "No se pudo mostrar esta página"
+
+#: src/preview.rs
+msgid "There's more. Open it to see the rest."
+msgstr "Hay más. Ábrelo para ver el resto."
+
+#: src/preview.rs
+msgid "This file is empty"
+msgstr "Este archivo está vacío"
+
+#: src/search.rs
+msgid "Any time"
+msgstr "Cualquier fecha"
+
+#: src/search.rs
+msgid "Today"
+msgstr "Hoy"
+
+#: src/search.rs
+msgid "The last 7 days"
+msgstr "Los últimos 7 días"
+
+#: src/search.rs
+msgid "This month"
+msgstr "Este mes"
+
+#: src/search.rs
+msgid "This year"
+msgstr "Este año"
+
+#: src/search.rs
+#, brace-format
+msgid "Since {day}"
+msgstr "Desde {day}"
+
+#: src/search.rs
+#, brace-format
+msgid "Until {day}"
+msgstr "Hasta {day}"
+
+#: src/search.rs
+msgid "Anything"
+msgstr "Cualquier tipo"
+
+#: src/search.rs
+msgid "Folders"
+msgstr "Carpetas"
+
+#: src/search.rs
+msgid "Documents"
+msgstr "Documentos"
+
+#: src/search.rs
+msgid "Images"
+msgstr "Imágenes"
+
+#: src/search.rs
+msgid "Music"
+msgstr "Música"
+
+#: src/search.rs
+msgid "Videos"
+msgstr "Vídeos"
+
+#: src/search.rs
+msgid "Code"
+msgstr "Código"
+
+#: src/search.rs
+msgid "Archives"
+msgstr "Archivos comprimidos"
+
+#: src/search.rs
+msgid "text inside"
+msgstr "texto dentro"
+
+#: src/ui.rs
+msgid "Give it a name"
+msgstr "Ponle un nombre"
+
+#: src/ui.rs
+msgid "That name is reserved"
+msgstr "Ese nombre está reservado"
+
+#: src/ui.rs
+msgid "Names can't contain “/”"
+msgstr "Los nombres no pueden contener «/»"
+
+#: src/ui.rs
+msgid "That name is too long"
+msgstr "Ese nombre es demasiado largo"
+
+#: src/ui.rs
+msgid "Saved server"
+msgstr "Servidor guardado"
+
+#: src/ui.rs
+msgid "Found nearby"
+msgstr "Encontrado cerca"
+
+#: src/ui.rs
+msgid "There are no files on the clipboard"
+msgstr "No hay archivos en el portapapeles"
+
+#: src/ui.rs
+msgid "Do the same for the rest"
+msgstr "Hacer lo mismo con el resto"
+
+#: src/ui.rs
+msgid "Files can't go there. Open a folder first."
+msgstr "Los archivos no pueden ir ahí. Abre antes una carpeta."
+
+#: src/ui.rs
+msgid "That's a lot to open at once. Pick 20 or fewer."
+msgstr "Son muchos a la vez. Elige 20 o menos."
+
+#: src/ui.rs
+msgid "Search apps"
+msgstr "Buscar aplicaciones"
+
+#: src/ui.rs
+msgid "Always use it for this type of file"
+msgstr "Usarla siempre para este tipo de archivo"
+
+#: src/ui.rs
+#, brace-format
+msgid "Couldn't start {name}: {e}"
+msgstr "No se pudo iniciar {name}: {e}"
+
+#: src/ui.rs
+#, brace-format
+msgid "{n} item ready to move"
+msgid_plural "{n} items ready to move"
+msgstr[0] "{n} elemento listo para mover"
+msgstr[1] "{n} elementos listos para mover"
+
+#: src/ui.rs
+#, brace-format
+msgid "{n} item ready to paste"
+msgid_plural "{n} items ready to paste"
+msgstr[0] "{n} elemento listo para pegar"
+msgstr[1] "{n} elementos listos para pegar"
+
+#: src/ui.rs
+msgid "Copied the path"
+msgstr "Ruta copiada"
+
+#: src/ui.rs
+msgid "New file.txt"
+msgstr "Nuevo archivo.txt"
+
+#: src/ui.rs
+#, brace-format
+msgid "Link to {name}"
+msgstr "Enlace a {name}"
+
+#: src/ui.rs
+msgid "Creating a link"
+msgstr "Creando un enlace"
+
+#: src/ui.rs
+msgid "Files"
+msgstr "Files"
+
+#: src/ui.rs
+#, brace-format
+msgid "Couldn't start the terminal: {e}"
+msgstr "No se pudo iniciar el terminal: {e}"
+
+#: src/ui.rs
+msgid "Terminals can't start here"
+msgstr "Aquí no se puede iniciar un terminal"
+
+#: src/ui.rs
+msgid "There's nothing to undo"
+msgstr "No hay nada que deshacer"
+
+#: src/ui.rs
+msgid "There's nothing to redo"
+msgstr "No hay nada que rehacer"
+
+#: src/ui.rs
+#, brace-format
+msgid "Couldn't save the stars: {e}"
+msgstr "No se pudieron guardar los destacados: {e}"
+
+#: src/ui.rs
+#, brace-format
+msgid "Couldn't change the list: {e}"
+msgstr "No se pudo cambiar la lista: {e}"
+
+#: src/ui.rs
+msgid "Every folder now looks like this one"
+msgstr "Ahora todas las carpetas se ven como esta"
+
+#: src/ui.rs
+msgid "From, like 2026-01-31"
+msgstr "Desde, por ejemplo 2026-01-31"
+
+#: src/ui.rs
+msgid "Until, or empty for today"
+msgstr "Hasta, vacío para hoy"
+
+#: src/ui.rs
+#, brace-format
+msgid "Signed out of {host}"
+msgstr "Sesión cerrada en {host}"
+
+#: src/ui.rs
+#, brace-format
+msgid "Couldn't open a window: {e}"
+msgstr "No se pudo abrir una ventana: {e}"
+
+#: src/ui.rs
+msgid "Flamenco Shell isn't installed"
+msgstr "Flamenco Shell no está instalado"
+
+#: src/ui.rs
+msgid "Something here already has that name"
+msgstr "Aquí ya hay algo con ese nombre"
+
+#: src/ui.rs
+#, brace-format
+msgid "“{name}” keeps its name: {why}"
+msgstr "«{name}» conserva su nombre: {why}"
+
+#: src/ui.rs
+#, brace-format
+msgid "Renaming to “{name}”"
+msgstr "Cambiando el nombre a «{name}»"
+
+#: src/ui.rs
+msgid "it's on another drive"
+msgstr "está en otra unidad"
+
+#: src/ui.rs
+#, brace-format
+msgid "Couldn't change the bookmarks: {e}"
+msgstr "No se pudieron cambiar los marcadores: {e}"
+
+#: src/ui.rs
+#, brace-format
+msgid "Bookmarked “{name}”"
+msgstr "Marcador añadido para «{name}»"
+
+#: src/ui.rs
+#, brace-format
+msgid "Removed the bookmark for “{name}”"
+msgstr "Marcador de «{name}» quitado"
+
+#: src/ui.rs
+msgid "Type"
+msgstr "Tipo"
+
+#: src/ui.rs
+msgid "Location"
+msgstr "Ubicación"
+
+#: src/ui.rs
+msgid "Modified"
+msgstr "Modificado"
+
+#: src/ui.rs
+msgid "Links to"
+msgstr "Enlaza a"
+
+#: src/ui.rs
+msgid "Came from"
+msgstr "Venía de"
+
+#: src/ui.rs
+msgid "Created"
+msgstr "Creado"
+
+#: src/ui.rs
+msgid "The server didn't accept that name and password"
+msgstr "El servidor no aceptó ese nombre y contraseña"
+
+#: src/ui.rs
+msgid "User name (empty for a guest)"
+msgstr "Nombre de usuario (vacío para invitado)"
+
+#: src/ui.rs
+msgid "Password"
+msgstr "Contraseña"
+
+#: src/ui.rs
+msgid "Workgroup or domain (optional)"
+msgstr "Grupo de trabajo o dominio (opcional)"
+
+#: src/ui.rs
+msgid "Remember the password in the keyring"
+msgstr "Recordar la contraseña en el llavero"
+
+#: src/ui.rs
+#, brace-format
+msgid "Creating “{name}”"
+msgstr "Creando «{name}»"
+
+#: src/ui.rs
+msgid "Write dates like 2026-01-31"
+msgstr "Escribe las fechas como 2026-01-31"
+
+#: src/ui.rs
+msgid "The first date has to come before the last"
+msgstr "La primera fecha debe ser anterior a la última"
+
+#: src/ui.rs
+msgid "Type the server's name or address"
+msgstr "Escribe el nombre o la dirección del servidor"
+
+#: src/ui.rs
+msgid "Couldn't save the password: secret-tool or a keyring is missing"
+msgstr "No se pudo guardar la contraseña: falta secret-tool o un llavero"
+
+#: src/ui.rs
+#, brace-format
+msgid "{name} now opens these files"
+msgstr "{name} abre ahora estos archivos"
+
+#: src/ui.rs
+#, brace-format
+msgid "Couldn't save the choice: {e}"
+msgstr "No se pudo guardar la elección: {e}"
+
+#: src/ui.rs
+#, brace-format
+msgid "Couldn't change it: {e}"
+msgstr "No se pudo cambiar: {e}"
+
+#: src/ui.rs
+msgid "Open in a new tab"
+msgstr "Abrir en una pestaña nueva"
+
+#: src/ui.rs
+msgid "Put back"
+msgstr "Restaurar"
+
+#: src/ui.rs
+#, brace-format
+msgid "Open with {name}"
+msgstr "Abrir con {name}"
+
+#: src/ui.rs
+msgid "Other app…"
+msgstr "Otra aplicación…"
+
+#: src/ui.rs
+msgid "Show the folder it's in"
+msgstr "Mostrar su carpeta"
+
+#: src/ui.rs
+msgid "Remove from recent"
+msgstr "Quitar de recientes"
+
+#: src/ui.rs
+msgid "Copy path"
+msgstr "Copiar ruta"
+
+#: src/ui.rs
+msgid "Rename"
+msgstr "Renombrar"
+
+#: src/ui.rs
+msgid "Extract here"
+msgstr "Extraer aquí"
+
+#: src/ui.rs
+msgid "Compress…"
+msgstr "Comprimir…"
+
+#: src/ui.rs
+msgid "Create a link"
+msgstr "Crear un enlace"
+
+#: src/ui.rs
+msgid "Remove the star"
+msgstr "Quitar de destacados"
+
+#: src/ui.rs
+msgid "Add a star"
+msgstr "Destacar"
+
+#: src/ui.rs
+msgid "Remove bookmark"
+msgstr "Quitar marcador"
+
+#: src/ui.rs
+msgid "Open a terminal here"
+msgstr "Abrir un terminal aquí"
+
+#: src/ui.rs
+#, brace-format
+msgid "Move {n} item to the trash"
+msgid_plural "Move {n} items to the trash"
+msgstr[0] "Mover {n} elemento a la papelera"
+msgstr[1] "Mover {n} elementos a la papelera"
+
+#: src/ui.rs
+#, brace-format
+msgid "Delete {n} item for good"
+msgid_plural "Delete {n} items for good"
+msgstr[0] "Eliminar {n} elemento definitivamente"
+msgstr[1] "Eliminar {n} elementos definitivamente"
+
+#: src/ui.rs
+msgid "Empty the trash"
+msgstr "Vaciar la papelera"
+
+#: src/ui.rs
+msgid "Refresh"
+msgstr "Actualizar"
+
+#: src/ui.rs
+msgid "Connect to a server…"
+msgstr "Conectar a un servidor…"
+
+#: src/ui.rs
+msgid "Sort by name"
+msgstr "Ordenar por nombre"
+
+#: src/ui.rs
+msgid "Sort by size"
+msgstr "Ordenar por tamaño"
+
+#: src/ui.rs
+msgid "Sort by type"
+msgstr "Ordenar por tipo"
+
+#: src/ui.rs
+msgid "Sort by date"
+msgstr "Ordenar por fecha"
+
+#: src/ui.rs
+msgid "Reverse the order"
+msgstr "Invertir el orden"
+
+#: src/ui.rs
+msgid "Folders first"
+msgstr "Carpetas primero"
+
+#: src/ui.rs
+msgid "Columns…"
+msgstr "Columnas…"
+
+#: src/ui.rs
+msgid "Show hidden files"
+msgstr "Mostrar archivos ocultos"
+
+#: src/ui.rs
+msgid "Show the sidebar"
+msgstr "Mostrar la barra lateral"
+
+#: src/ui.rs
+msgid "Shell appearance"
+msgstr "Apariencia del shell"
+
+#: src/ui.rs
+msgid "Between two dates…"
+msgstr "Entre dos fechas…"
+
+#: src/ui.rs
+msgid "Unmount"
+msgstr "Desmontar"
+
+#: src/ui.rs
+msgid "Sign out"
+msgstr "Cerrar sesión"
+
+#: src/ui.rs
+msgid "Forget this server"
+msgstr "Olvidar este servidor"
+
+#: src/ui.rs
+msgid "Things on a server can't go in the trash"
+msgstr "Lo que está en un servidor no puede ir a la papelera"
+
+#: src/ui.rs
+msgid "That isn't an address Files can open"
+msgstr "Files no puede abrir esa dirección"
+
+#: src/ui.rs
+#, brace-format
+msgid "No app is set to open “{name}”"
+msgstr "No hay ninguna aplicación para abrir «{name}»"
+
+#: src/ui.rs
+msgid "Last opened"
+msgstr "Última apertura"
+
+#: src/ui.rs
+msgid "Permissions"
+msgstr "Permisos"
+
+#: src/util.rs
+#, brace-format
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} byte"
+msgstr[1] "{n} bytes"
+
+#: src/util.rs
+#, brace-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} elemento"
+msgstr[1] "{n} elementos"
+
+#: src/util.rs
+#, brace-format
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} archivo"
+msgstr[1] "{n} archivos"
+
+#: src/util.rs
+#, brace-format
+msgid "{n} folder"
+msgid_plural "{n} folders"
+msgstr[0] "{n} carpeta"
+msgstr[1] "{n} carpetas"
+
+#: src/util.rs
+#, brace-format
+msgid "Today, {time}"
+msgstr "Hoy, {time}"
+
+#: src/util.rs
+#, brace-format
+msgid "Yesterday, {time}"
+msgstr "Ayer, {time}"
+
+#: src/vfs.rs
+#, brace-format
+msgid "{h} needs you to sign in"
+msgstr "{h} pide que inicies sesión"
+
+#: src/vfs.rs
+msgid "that name is already taken"
+msgstr "ese nombre ya está en uso"
+
+#: src/vfs.rs
+msgid "it isn't there any more"
+msgstr "ya no está ahí"
+
+#: src/vfs.rs
+msgid "cancelled"
+msgstr "cancelado"
+
+#: src/vfs.rs
+msgid "you don't have permission"
+msgstr "no tienes permiso"
+
+#: src/vfs.rs
+msgid "the drive is full"
+msgstr "la unidad está llena"
+
+#: src/vfs.rs
+msgid "the drive is read-only"
+msgstr "la unidad es de solo lectura"
+
+#: src/vfs.rs
+msgid "this isn't a folder"
+msgstr "esto no es una carpeta"
+
+#: src/vfs.rs
+msgid "the server's drive is full"
+msgstr "la unidad del servidor está llena"
+
+#: src/vfs.rs
+msgid "someone else is using it"
+msgstr "otra persona lo está usando"
+
+#: src/vfs.rs
+#, brace-format
+msgid "there's no server called {host}"
+msgstr "no hay ningún servidor llamado {host}"
+
+#: src/vfs.rs
+#, brace-format
+msgid "{host} isn't answering"
+msgstr "{host} no responde"
+
+#: src/vfs.rs
+#, brace-format
+msgid "the connection to {host} was lost"
+msgstr "se perdió la conexión con {host}"
+
+#: src/vfs.rs
+msgid "Shared folder"
+msgstr "Carpeta compartida"
+
+#: src/vfs.rs
+msgid "that can't be deleted"
+msgstr "eso no se puede eliminar"
+
+#: src/vfs.rs
+msgid "it's a device or a pipe, not a file"
+msgstr "es un dispositivo o una tubería, no un archivo"
+
+msgid "Some files could not be renamed back"
+msgstr "No se pudieron restaurar algunos nombres"
+
+msgid "No runtime directory"
+msgstr "No hay directorio de ejecución"
+
+msgid "Could not mount admin:/// with GVFS: {error}"
+msgstr "No se pudo montar admin:/// con GVFS: {error}"
+
+msgid "Group and permissions"
+msgstr "Grupo y permisos"
+
+msgid "Empty file"
+msgstr "Archivo vacío"
+
+msgid "Pattern  [original]  [n]  [date]"
+msgstr "Patrón  [original]  [n]  [date]"
+
+msgid "Find instead of using a pattern"
+msgstr "Buscar en lugar de usar un patrón"
+
+msgid "Replace with"
+msgstr "Reemplazar por"
+
+msgid "Password (optional, ZIP only)"
+msgstr "Contraseña (opcional, solo ZIP)"
+
+msgid "Use a single line of up to 1023 bytes for the password"
+msgstr "Usa una sola línea de hasta 1023 bytes para la contraseña"
+
+msgid "Two items would have the same name"
+msgstr "Dos elementos tendrían el mismo nombre"
+
+msgid "No names would change"
+msgstr "No cambiaría ningún nombre"
+
+msgid "Choose ZIP to set a password"
+msgstr "Elige ZIP para establecer una contraseña"
+
+msgid "Group name or ID"
+msgstr "Nombre o ID del grupo"
+
+msgid "Apply folder permissions to all contents"
+msgstr "Aplicar permisos de la carpeta a todo el contenido"
+
+msgid "Extract with password…"
+msgstr "Extraer con contraseña…"
+
+msgid "Open as administrator"
+msgstr "Abrir como administrador"
+
+msgid "Scripts…"
+msgstr "Scripts…"
+
+msgid "New document…"
+msgstr "Documento nuevo…"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Select folder"
+msgstr "Seleccionar carpeta"
+
+msgid "Options"
+msgstr "Opciones"
+
+msgid "Locked"
+msgstr "Bloqueado"
+
+msgid "Connected"
+msgstr "Conectado"
+
+msgid "Other Locations"
+msgstr "Otras ubicaciones"
+
+msgid "Save as"
+msgstr "Guardar como"
+
+msgid "Replace existing file?"
+msgstr "¿Reemplazar el archivo existente?"
+
+msgid "Rename bookmark"
+msgstr "Cambiar nombre del marcador"
+
+msgid "Unlock drive"
+msgstr "Desbloquear unidad"
+
+msgid "Completed"
+msgstr "Completado"
+
+msgid "Choose a local folder"
+msgstr "Elige una carpeta local"
+
+msgid "Check the selection and try again"
+msgstr "Comprueba la selección e inténtalo de nuevo"
+
+msgid "Server (SMB, SFTP, FTP or WebDAV URL)"
+msgstr "Servidor (URL de SMB, SFTP, FTP o WebDAV)"

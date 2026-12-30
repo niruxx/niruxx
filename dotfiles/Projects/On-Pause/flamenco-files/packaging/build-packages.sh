@@ -1,17 +1,18 @@
 #!/usr/bin/env bash
-# Build Flamenco Files packages into dist/.
+# Build Sombra Files packages into dist/.
 #
 #   packaging/build-packages.sh [arch|debian|fedora|all]   (default: all)
 #
 # Arch uses makepkg when it's installed, otherwise an archlinux container.
 # Debian and Fedora always build in a container (podman, or docker), so each
-# package links against that distro's own Qt. Set DEBIAN_IMAGE / FEDORA_IMAGE /
-# ARCH_IMAGE to build for another release (Qt 6.7 or newer is needed).
+# package links against that distro's own libraries. Set DEBIAN_IMAGE / FEDORA_IMAGE /
+# ARCH_IMAGE to build for another release. The container's Rust is installed with
+# rustup, as distros often have one that's too old.
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
 dist="$root/dist"
-version="$(sed -n 's/^project(flamenco-files VERSION \([0-9.]*\).*/\1/p' "$root/CMakeLists.txt")"
+version="$(sed -n 's/^version = "\(.*\)"/\1/p' "$root/Cargo.toml" | head -1)"
 name="flamenco-files-$version"
 
 DEBIAN_IMAGE="${DEBIAN_IMAGE:-docker.io/library/debian:stable}"
@@ -32,7 +33,7 @@ need_engine() {
 tarball() {
     mkdir -p "$dist"
     tar -C "$root/.." -czf "$dist/$name.tar.gz" \
-        --exclude=build --exclude=dist --exclude=.git \
+        --exclude=target --exclude=dist --exclude=.git \
         --exclude='packaging/arch/src' --exclude='packaging/arch/pkg' --exclude='*.pkg.tar.zst' \
         --transform "s|^$(basename "$root")|$name|" \
         "$(basename "$root")"
@@ -49,9 +50,9 @@ build_arch() {
         need_engine Arch
         # makepkg refuses to run as root: build as a throwaway user
         "$engine" run --rm -v "$root:/src:ro" -v "$dist:/out" "$ARCH_IMAGE" bash -euc '
-            pacman -Syu --noconfirm --needed base-devel cmake qt6-base qt6-declarative qt6-svg qt6-imageformats libarchive >/dev/null
+            pacman -Syu --noconfirm --needed base-devel cargo wayland libglvnd libxkbcommon >/dev/null
             useradd -m builder
-            cp -r /src /home/builder/src && rm -rf /home/builder/src/build
+            cp -r /src /home/builder/src && rm -rf /home/builder/src/target
             chown -R builder /home/builder/src
             su builder -c "cd /home/builder/src/packaging/arch && makepkg -f --noconfirm"
             cp /home/builder/src/packaging/arch/*.pkg.tar.zst /out/'
@@ -65,12 +66,14 @@ build_debian() {
     "$engine" run --rm -v "$dist:/out" -e "NAME=$name" "$DEBIAN_IMAGE" bash -euc '
         export DEBIAN_FRONTEND=noninteractive
         apt-get update -qq
-        apt-get install -y -qq build-essential debhelper cmake qt6-base-dev qt6-declarative-dev qt6-declarative-dev-tools >/dev/null
+        apt-get install -y -qq build-essential debhelper curl ca-certificates pkg-config libwayland-dev libegl-dev libxkbcommon-dev >/dev/null
+        curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal >/dev/null
+        . "$HOME/.cargo/env"
         mkdir -p /build && cd /build
         tar xzf "/out/$NAME.tar.gz"
         cd "$NAME"
         cp -r packaging/debian debian
-        dpkg-buildpackage -us -uc -b
+        dpkg-buildpackage -us -uc -b -d
         cp ../*.deb /out/'
 }
 
@@ -79,7 +82,9 @@ build_fedora() {
     need_engine Fedora
     tarball
     "$engine" run --rm -v "$dist:/out" -v "$root/packaging/fedora:/spec:ro" -e "NAME=$name" "$FEDORA_IMAGE" bash -euc '
-        dnf -y -q install rpm-build cmake gcc-c++ qt6-qtbase-devel qt6-qtdeclarative-devel desktop-file-utils >/dev/null
+        dnf -y -q install rpm-build gcc make wayland-devel mesa-libEGL-devel libxkbcommon-devel desktop-file-utils >/dev/null
+        curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal >/dev/null
+        . "$HOME/.cargo/env"
         mkdir -p ~/rpmbuild/SOURCES
         cp "/out/$NAME.tar.gz" ~/rpmbuild/SOURCES/
         rpmbuild -bb /spec/flamenco-files.spec

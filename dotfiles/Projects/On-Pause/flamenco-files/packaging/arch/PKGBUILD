@@ -1,27 +1,34 @@
 # Maintainer: niruxxdaboi
 # Builds from this checkout: packaging/build-packages.sh arch (or makepkg -f in this folder)
 pkgname=flamenco-files
-pkgver=0.1.0
-pkgrel=1
-pkgdesc='A Material 3 Expressive file manager for Flamenco Shell'
+pkgver=0.2.0
+pkgrel=2
+pkgdesc='Sombra Files, a toolkit-free file manager in the style of Flamenco Shell'
 arch=('x86_64' 'aarch64')
 url='https://github.com/niruxx/flamenco-files'
 license=('unknown' 'Apache-2.0' 'OFL-1.1')  # the app: none chosen yet; Material Symbols: Apache-2.0; Google Sans: OFL-1.1
-depends=('qt6-base' 'qt6-declarative' 'qt6-svg' 'qt6-imageformats' 'libarchive' 'util-linux' 'hicolor-icon-theme')
-makedepends=('cmake')
+depends=('wayland' 'libglvnd' 'libxkbcommon' 'gcc-libs' 'libarchive' 'util-linux' 'hicolor-icon-theme' 'python-gobject')
+makedepends=('cargo')
 optdepends=(
+    'gvfs: network locations and online accounts'
+    'gvfs-mtp: phones'
+    'gvfs-gphoto2: cameras'
+    'libnotify: desktop notifications'
     'flamenco-shell: the desktop shell whose theme Files follows live'
     'matugen: colors from the wallpaper'
+    'libsecret: remember passwords for Samba servers'
     'udisks2: mount, unmount and eject drives'
     'ffmpegthumbnailer: video thumbnails'
-    'poppler: PDF thumbnails'
+    'poppler: PDF thumbnails and previews'
+    'ffmpeg: play sound and video in the preview'
+    'ripgrep: faster search inside files'
+    'localsearch: search inside files with the index'
 )
 
 build() {
-    cmake -B build -S "$startdir/../.." -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
-    cmake --build build
+    make -C "$startdir/../.." CARGO_TARGET_DIR="$srcdir/target"
 }
 
 package() {
-    DESTDIR="$pkgdir" cmake --install build
+    make -C "$startdir/../.." CARGO_TARGET_DIR="$srcdir/target" DESTDIR="$pkgdir" PREFIX=/usr install
 }

@@ -1,3 +1,9 @@
+flamenco-files (0.2.0-1) unstable; urgency=medium
+
+  * Rebuilt in Rust without a GUI toolkit, as Sombra Files, with Samba support.
+
+ -- niruxxdaboi <perezkyle6@gmail.com>  Mon, 28 Dec 2026 12:00:00 -0600
+
 flamenco-files (0.1.0-1) unstable; urgency=medium
 
   * First release.

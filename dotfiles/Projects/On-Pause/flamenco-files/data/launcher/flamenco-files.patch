@@ -1,0 +1,16 @@
+--- a/Modules/Launcher/Launcher.qml
++++ b/Modules/Launcher/Launcher.qml
+@@ -347,5 +347,5 @@
+                 Panels.qr = term.slice(3).trim();
+             } else if (item.kind === "file")
+-                Paths.openUrl(item.path);
++                Paths.start(["flamenco-files", "--", item.path]);
+             else if (item.kind === "web")
+                 Paths.openUrl(webUrl.replace("%s", encodeURIComponent(term)));
+@@ -451,5 +451,5 @@
+                 }
+                 fileProc.request = panel.term;
+-                fileProc.command = [Paths.bin, "files", panel.term];
++                fileProc.command = ["flamenco-files", "--launcher-search", panel.term];
+                 fileProc.running = true;
+             }

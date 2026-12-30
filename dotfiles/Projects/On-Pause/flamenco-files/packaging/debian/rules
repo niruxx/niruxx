@@ -1,8 +1,7 @@
 #!/usr/bin/make -f
-export DEB_BUILD_MAINT_OPTIONS = hardening=+all
-
+# The Makefile does the work. Cargo comes from rustup if the distro's is too old.
 %:
-	dh $@ --buildsystem=cmake
+	dh $@
 
-override_dh_auto_configure:
-	dh_auto_configure -- -DCMAKE_BUILD_TYPE=Release
+override_dh_auto_install:
+	$(MAKE) install DESTDIR=$(CURDIR)/debian/flamenco-files PREFIX=/usr
